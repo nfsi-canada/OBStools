@@ -40,18 +40,17 @@ jobs:
           conda info
           conda config --add channels conda-forge
           conda install obspy pandas libstdcxx-ng
-          pip install stdb
+          pip install git+https://github.com/schaefferaj/StDb
           pip install .
 
-      # - name: Tests
-      #   shell: bash -l {0}
-      #   run: |
-      #     export MPLBACKEND=Agg
-      #     mkdir empty
-      #     cd empty
-      #     conda install pytest-cov
-      #     pytest -v --cov=obstools ../obstools/tests/
-      #     bash <(curl -s https://codecov.io/bash)
+      - name: Tests
+        shell: bash -l {0}
+        run: |
+          export MPLBACKEND=Agg
+          conda install pytest
+          mkdir empty
+          cd empty
+          pytest -v ../obstools/tests/test_0_imports.py ../obstools/tests/test_1_args.py ../obstools/tests/test_5_tilt.py
 
       - name: Make docs
         if: matrix.python-version == '3.12' 
