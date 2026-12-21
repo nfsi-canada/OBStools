@@ -1,4 +1,4 @@
-project('rfpy', 'c',
+project('obstools', 'c',
   version : '0.2.2',
   license: 'MIT',
   meson_version: '>=0.64.0',
