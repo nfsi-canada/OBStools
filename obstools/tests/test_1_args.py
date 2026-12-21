@@ -2,7 +2,6 @@ import numpy as np
 from importlib.resources import files
 from pathlib import Path
 import pytest
-from parser import ParserError
 
 
 dbfile = str(files('obstools') / 'examples/meta/M08A.pkl')
@@ -20,12 +19,6 @@ def test_get_daylong_arguments():
     # keys
     args = atacr.get_daylong_arguments([
         dbfile, '--keys', 'MM08'])
-    # channels
-    args = atacr.get_daylong_arguments([
-        dbfile, '--channels', '12,P'])
-    with pytest.raises(SystemExit):
-        atacr.get_daylong_arguments([
-            dbfile, '--channels', 'J,P'])
     # start time
     args = atacr.get_daylong_arguments([
         dbfile, '--start', '2020-01-01'])
@@ -40,20 +33,20 @@ def test_get_daylong_arguments():
             dbfile, '--end', 'abcd'])
     # user auth
     args = atacr.get_daylong_arguments([
-        dbfile, '-U', 'user:name'])
+        dbfile, '--user-auth', 'user:name'])
     with pytest.raises(SystemExit):
         atacr.get_daylong_arguments([
-            dbfile, '-U', 'abcd'])
+            dbfile, '--user-auth', 'abcd'])
     # sampling rate
     with pytest.raises(SystemExit):
         atacr.get_daylong_arguments([
             dbfile, '--sampling-rate', 'abcd'])
     # units
-    with pytest.raises(Exception):
+    with pytest.raises(SystemExit):
         atacr.get_daylong_arguments([
             dbfile, '--units', 'abcd'])
     # pre-filt
-    with pytest.raises(Exception):
+    with pytest.raises(SystemExit):
         atacr.get_daylong_arguments([
             dbfile, '--pre-filt', '0.1,0.2,0.3'])
 
@@ -73,12 +66,6 @@ def test_get_event_arguments():
     # keys
     args = atacr.get_event_arguments([
         dbfile, '--keys', '7D.MM08'])
-    # channels
-    args = atacr.get_event_arguments([
-        dbfile, '--channels', '12,P'])
-    with pytest.raises(SystemExit):
-        atacr.get_event_arguments([
-            dbfile, '--channels', 'J,P'])
     # start time
     args = atacr.get_event_arguments([
         dbfile, '--start', '2020-01-01'])
@@ -93,10 +80,10 @@ def test_get_event_arguments():
             dbfile, '--end', 'abcd'])
     # user auth
     args = atacr.get_event_arguments([
-        dbfile, '-U', 'user:name'])
+        dbfile, '--user-auth', 'user:name'])
     with pytest.raises(SystemExit):
         atacr.get_event_arguments([
-            dbfile, '-U', 'abcd'])
+            dbfile, '--user-auth', 'abcd'])
     # sampling rate
     with pytest.raises(SystemExit):
         atacr.get_event_arguments([
@@ -116,7 +103,7 @@ def test_get_event_arguments():
         atacr.get_event_arguments([
             dbfile, '--max-dist', 'abcd'])
     # pre-filt
-    with pytest.raises(Exception):
+    with pytest.raises(SystemExit):
         atacr.get_event_arguments([
             dbfile, '--pre-filt', '0.1,0.2,0.3'])
     return args0
@@ -149,10 +136,10 @@ def test_get_dailyspec_arguments():
             dbfile, '--end', 'abcd'])
     # frequencies
     args = atacr.get_dailyspec_arguments([
-        dbfile, '--freq-band', '0.004,2.'])
+        dbfile, '--flag-freqs', '0.004,2.'])
     with pytest.raises(Exception):
         atacr.get_dailyspec_arguments([
-            dbfile, '--freq-band', '0.1'])
+            dbfile, '--flag-freqs', '0.1'])
 
     return args0
 
@@ -181,10 +168,10 @@ def test_get_cleanspec_arguments():
             dbfile, '--end', 'abcd'])
     # frequencies
     args = atacr.get_cleanspec_arguments([
-        dbfile, '--freq-band', '0.004,2.'])
+        dbfile, '--flag-freqs', '0.004,2.'])
     with pytest.raises(Exception):
         atacr.get_cleanspec_arguments([
-            dbfile, '--freq-band', '0.1'])
+            dbfile, '--flag-freqs', '0.1'])
     return args0
 
 
