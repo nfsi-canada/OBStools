@@ -405,11 +405,15 @@ def calculate_tilt(ft1, ft2, ftZ, ftP, f, goodwins, tiltfreqs,
     phi : :class:`~numpy.ndarray`
         Array of azimuths CW from H1 considered
     tilt_dir : float
-        Tilt direction (azimuth CW from H1) at maximum coherence
-        between rotated H1 and Z
+        Tilt direction, in degrees in [0, 360) clockwise from H1 (with H2
+        90 degrees clockwise from H1), at maximum coherence between rotated
+        H and Z. It is the horizontal direction toward which the top of the
+        Z component leans, i.e. the direction where rotated H and Z are in
+        phase. Values from versions before 0.2.2 correspond to
+        ``(360 - tilt_dir) % 360``.
     tilt_ang : float
-        Tilt angle (down from HZ/3) at maximum coherence
-        between rotated H1 and Z
+        Tilt angle of the Z component away from vertical, in degrees
+        (arctan of the H-Z admittance at the tilt direction)
     coh_value : float
         Mean coherence value at tilt direction
     phase_value : float
@@ -480,11 +484,10 @@ def calculate_tilt(ft1, ft2, ftZ, ftP, f, goodwins, tiltfreqs,
 
     if np.abs(phase_value) > np.pi/2:
         tilt_dir += 180.
-    if tilt_dir > 360.:
-        tilt_dir -= 360.
+    tilt_dir = tilt_dir % 360.
 
-    # Refine search
-    rphi = np.arange(tilt_dir-10., tilt_dir+10., 1.)
+    # Refine search (+/- 10 degrees, inclusive, wrapped to [0, 360))
+    rphi = np.arange(tilt_dir-10., tilt_dir+10.5, 1.) % 360.
     rcoh = np.zeros(len(rphi))
     rad = np.zeros(len(rphi))
     rph = np.zeros(len(rphi))
@@ -530,6 +533,16 @@ def calculate_tilt(ft1, ft2, ftZ, ftP, f, goodwins, tiltfreqs,
     coh_value = rcoh[ind[0]][0]
     tilt_dir = rphi[ind[0]][0]
     tilt_ang = np.arctan(admit_value)*180./np.pi
+
+    # Resolve the 180-degree ambiguity at the refined maximum: coherence and
+    # admittance are unchanged when H changes sign (d -> d + 180), so only
+    # the phase between H and Z tells the two directions apart. Keep the
+    # direction where H and Z are in phase (|phase| <= 90 deg), which is the
+    # direction toward which the top of the Z component leans.
+    if np.abs(phase_value) > np.pi/2:
+        tilt_dir += 180.
+        phase_value = np.angle(np.exp(1j*(phase_value + np.pi)))
+    tilt_dir = tilt_dir % 360.
 
     # Now calculate spectra at tilt direction
     ftH = rotate_dir(ft2, ft1, tilt_dir)
@@ -659,28 +672,39 @@ def phase(Gxy):
 
 def rotate_dir(x, y, theta):
     """
-    Rotates (x, y) data clockwise by an angle theta. Returns the
-    rotated component y.
+    Projects horizontal data onto the direction at an angle theta,
+    measured clockwise from the `y` axis (seen from above), where the
+    `x` axis is 90 degrees clockwise from `y`. Call it as
+    ``rotate_dir(ft2, ft1, theta)`` so that `y` = H1 and `x` = H2
+    (H2 is 90 degrees clockwise from H1, as E is from N). The returned
+    component is ``cos(theta)*y + sin(theta)*x``, so theta = 90 returns H2.
+
+    .. note::
+        Before version 0.2.2 this function returned
+        ``cos(theta)*y - sin(theta)*x``, i.e., the angle was effectively
+        counter-clockwise from H1, although tilt directions were documented
+        as clockwise from H1. A tilt direction ``d_old`` obtained with an
+        older version corresponds to ``(360 - d_old) % 360`` now.
 
     Parameters
     ----------
     x : :class:`~numpy.ndarray`
-        Array of values along the `x` coordinate
+        Array of values along the `x` coordinate (H2)
     y : :class:`~numpy.ndarray`
-        Array of values along the `y` coordinate
-    theta : :class:`~numpy.ndarray`
-        Angle in degrees
+        Array of values along the `y` coordinate (H1)
+    theta : float
+        Angle in degrees, clockwise from `y` (H1)
 
     Returns
     -------
     y_rotated: :class:`~numpy.ndarray`
-        Rotated array of component `y`
+        Component along the direction theta
 
     """
 
     d = theta*np.pi/180.
-    rot_mat = [[np.cos(d), np.sin(d)],
-               [-np.sin(d), np.cos(d)]]
+    rot_mat = [[np.cos(d), -np.sin(d)],
+               [np.sin(d), np.cos(d)]]
 
     vxy_rotated = np.tensordot(rot_mat, [x, y], axes=1)
 

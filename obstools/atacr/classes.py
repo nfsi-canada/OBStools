@@ -29,7 +29,7 @@ import numpy as np
 import pickle
 from obspy.core import Stream, Trace, read
 from obstools.atacr import utils, plotting
-from pkg_resources import resource_filename
+from importlib.resources import files
 from pathlib import Path
 np.seterr(all='ignore')
 # np.set_printoptions(threshold=sys.maxsize)
@@ -218,7 +218,7 @@ class DayNoise(object):
         # Load example data if initializing empty object
         if tr1 == 'demo' or tr1 == 'Demo':
             print("Uploading demo data - March 04, 2012, station 7D.M08A")
-            exmpl_path = Path(resource_filename('obstools', 'examples'))
+            exmpl_path = Path(str(files('obstools') / 'examples'))
             fn = exmpl_path / 'data' / '2012.064*.SAC'
             st = read(str(fn))
             tr1 = st.select(component='1')[0]
@@ -941,7 +941,7 @@ class StaNoise(object):
     def __init__(self, daylist=None):
 
         def _load_dn(day):
-            exmpl_path = Path(resource_filename('obstools', 'examples'))
+            exmpl_path = Path(str(files('obstools') / 'examples'))
             fn = '2012.'+day+'*.SAC'
             fn = exmpl_path / 'data' / fn
             st = read(str(fn))
@@ -1853,7 +1853,7 @@ class EventStream(object):
         if tr1 == 'demo':
             print("Uploading demo earthquake data - March 09, 2012, " +
                   "station 7D.M08A")
-            exmpl_path = Path(resource_filename('obstools', 'examples'))
+            exmpl_path = Path(str(files('obstools') / 'examples'))
             fn = exmpl_path / 'event' / '2012.069*.SAC'
             st = read(str(fn))
             tr1 = st.select(component='1')[0]
@@ -2068,7 +2068,7 @@ class EventStream(object):
                 if value and tf_list[key]:
 
                     # Rotate horizontals
-                    ftH = utils.rotate_dir(ft1, ft2, tfnoise.tilt)
+                    ftH = utils.rotate_dir(ft2, ft1, tfnoise.tilt)
 
                     TF_ZH = transfunc[key]['TF_ZH']
                     corrspec = ftZ - TF_ZH*ftH
@@ -2079,7 +2079,7 @@ class EventStream(object):
                 if value and tf_list[key]:
 
                     # Rotate horizontals
-                    ftH = utils.rotate_dir(ft1, ft2, tfnoise.tilt)
+                    ftH = utils.rotate_dir(ft2, ft1, tfnoise.tilt)
 
                     TF_ZH = transfunc['ZH']['TF_ZH']
                     TF_PH = transfunc[key]['TF_PH']

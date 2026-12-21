@@ -337,18 +337,18 @@ def fig_tilt_date(gooddays, coh, ph, ad, phi, tilt_dir, tilt_ang, date):
     ax13.axvline(meantiltdir, c='grey', ls=':')
     ax11.set_ylabel('Coherence')
     ax11.set_ylim((0, 1.))
-    ax11.set_xlabel('Angle CW from H1 ($^{\circ}$)')
+    ax11.set_xlabel(r'Angle CW from H1 ($^{\circ}$)')
     ax12.set_ylabel('Phase')
-    ax12.set_xlabel('Angle CW from H1 ($^{\circ}$)')
+    ax12.set_xlabel(r'Angle CW from H1 ($^{\circ}$)')
     ax13.set_ylabel('log$_{10}$(Admittance)')
-    ax13.set_xlabel('Angle CW from H1 ($^{\circ}$)')
+    ax13.set_xlabel(r'Angle CW from H1 ($^{\circ}$)')
     ax2.legend(loc='best', fontsize=8)
     ax2.set_xticklabels([])
-    ax2.set_ylabel('Tilt dir. ($^{\circ}$)')
+    ax2.set_ylabel(r'Tilt dir. ($^{\circ}$)')
     ax2.set_ylim(-10, 370)
     ax3.legend(loc='best', fontsize=8)
     ax3.set_xticklabels([])
-    ax3.set_ylabel('Tilt angle ($^{\circ}$)')
+    ax3.set_ylabel(r'Tilt angle ($^{\circ}$)')
     # ax3.set_ylim(0., 5.0)
     ax4.set_ylabel('Coherence')
     ax4.set_ylim(-0.1, 1.1)
@@ -357,7 +357,7 @@ def fig_tilt_date(gooddays, coh, ph, ad, phi, tilt_dir, tilt_ang, date):
     ax13twin = ax13.twinx()
 
     # Set the secondary y-axis with the same tick locs as the primary y-axis
-    ax13twin.set_ylabel('Tilt ang. ($^{\circ}$)')
+    ax13twin.set_ylabel(r'Tilt ang. ($^{\circ}$)')
 
     # Get current ticks on the primary y-axis
     primary_ticks = ax13.get_yticks()
@@ -413,7 +413,7 @@ def fig_tilt_polar_date(gooddays, coh, ph, ad, phi, tilt_dir, tilt_ang, date):
 
     # ax.set_ylim(0, 2)
     ax.set_title(
-        'Tilt direction {0:.1f} $\pm$ {1:.1f} \nTilt angle {2:.2f} $\pm$ {3:.2f}'.format(
+        'Tilt direction {0:.1f} $\\pm$ {1:.1f} \nTilt angle {2:.2f} $\\pm$ {3:.2f}'.format(
             meantiltdir, 2*stdetiltdir, meantiltang, 2*stdetiltang))
 
     return plt
@@ -473,17 +473,17 @@ def fig_tilt_day(coh_phi, ph_phi, ad_phi, phi,
     ax21.axvline(tilt_dir, c='C1')
     ax21.set_ylim((0, 1.))
     ax21.set_ylabel('Mean coherence')
-    ax21.set_xlabel('Tilt dir. ($^{\circ}$ CW from H1)')
+    ax21.set_xlabel(r'Tilt dir. ($^{\circ}$ CW from H1)')
 
     ax22.plot(phi, ph_phi*180./np.pi)
     ax22.axvline(tilt_dir, c='C1')
     ax22.set_ylabel('Mean phase')
-    ax22.set_xlabel('Tilt dir. ($^{\circ}$ CW from H1)')
+    ax22.set_xlabel(r'Tilt dir. ($^{\circ}$ CW from H1)')
 
     ax23.plot(phi, np.log10(ad_phi))
     ax23.axvline(tilt_dir, c='C1')
     ax23.set_ylabel('Mean log$_{10}$(admittance)')
-    ax23.set_xlabel('Tilt dir. ($^{\circ}$ CW from H1)')
+    ax23.set_xlabel(r'Tilt dir. ($^{\circ}$ CW from H1)')
 
     freqs2 = (f > 0.) & (f < 0.1)
     freqs = (f > f_tilt[0]) & (f < f_tilt[1])
@@ -512,7 +512,7 @@ def fig_tilt_day(coh_phi, ph_phi, ad_phi, phi,
     ax13twin = ax13.twinx()
 
     # Set the secondary y-axis to have the same tick locations as the primary y-axis
-    ax13twin.set_ylabel('Tilt ang. ($^{\circ}$)')
+    ax13twin.set_ylabel(r'Tilt ang. ($^{\circ}$)')
 
     # Get current ticks on the primary y-axis
     primary_ticks = ax13.get_yticks()
