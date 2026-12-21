@@ -7,14 +7,13 @@ import stdb
 import numpy as np
 import shutil
 from pathlib import Path
-from pkg_resources import resource_filename
+from importlib.resources import files
 from obspy.clients.fdsn import Client
 from obstools.atacr import DayNoise, StaNoise, TFNoise
 from obstools.atacr import EventStream, Power, Cross, Rotation
 from obstools.atacr import utils, plotting
 
-dbfile = resource_filename('obstools',
-                           'examples/meta/M08A.pkl')
+dbfile = str(files('obstools') / 'examples/meta/M08A.pkl')
 
 curdir = Path.cwd()
 datadir = curdir / 'DATA'

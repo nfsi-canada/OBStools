@@ -1,13 +1,13 @@
 from obspy import UTCDateTime, read
 from obstools.atacr import utils
-from pkg_resources import resource_filename
+from importlib.resources import files
 from pathlib import Path
 import shutil
 import glob
 import os
 
 # Path where data are located
-exmpl_path = Path(resource_filename('obstools', 'examples'))
+exmpl_path = Path(str(files('obstools') / 'examples'))
 
 
 def test_get_data():

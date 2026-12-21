@@ -1,12 +1,11 @@
 import numpy as np
-from pkg_resources import resource_filename
+from importlib.resources import files
 from pathlib import Path
 import pytest
 from parser import ParserError
 
 
-dbfile = resource_filename('obstools',
-                           'examples/meta/M08A.pkl')
+dbfile = str(files('obstools') / 'examples/meta/M08A.pkl')
 
 
 def test_get_daylong_arguments():
