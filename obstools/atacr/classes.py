@@ -2068,7 +2068,7 @@ class EventStream(object):
                 if value and tf_list[key]:
 
                     # Rotate horizontals
-                    ftH = utils.rotate_dir(ft1, ft2, tfnoise.tilt)
+                    ftH = utils.rotate_dir(ft2, ft1, tfnoise.tilt)
 
                     TF_ZH = transfunc[key]['TF_ZH']
                     corrspec = ftZ - TF_ZH*ftH
@@ -2079,7 +2079,7 @@ class EventStream(object):
                 if value and tf_list[key]:
 
                     # Rotate horizontals
-                    ftH = utils.rotate_dir(ft1, ft2, tfnoise.tilt)
+                    ftH = utils.rotate_dir(ft2, ft1, tfnoise.tilt)
 
                     TF_ZH = transfunc['ZH']['TF_ZH']
                     TF_PH = transfunc[key]['TF_PH']
