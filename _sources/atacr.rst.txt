@@ -1120,6 +1120,27 @@ The legends show the mean and 2-sigma error on the "good" estimates.
 
 .. note ::
 
+    **Tilt orientation convention.** The tilt direction is given in degrees
+    in [0, 360), clockwise from H1, assuming that H2 is 90 degrees clockwise
+    from H1 (as E is from N) and that Z is positive up. It is the horizontal
+    direction toward which the top of the Z component leans, which is the
+    direction where the rotated horizontal and Z are in phase (phase within
+    +/- 90 degrees of 0). The tilt angle is the angle of Z away from vertical,
+    from the arctangent of the H-Z admittance at that direction.
+
+    **Change in version 0.2.2.** Earlier versions rotated the horizontals
+    counter-clockwise from H1 while labelling the result as clockwise, so
+    tilt directions computed with versions up to 0.2.1 are mirrored about
+    H1: a direction ``d_old`` corresponds to ``(360 - d_old) % 360`` with
+    the current convention (the two agree only for 0 and 180 degrees). The
+    tilt angle is unaffected. The "ZH" and "ZP-H" corrections in earlier
+    versions also rotated the horizontals with H1 and H2 swapped, so they
+    removed tilt noise along a different direction than the one used to
+    estimate the transfer function; re-run ``atacr_daily_spectra`` and the
+    later steps to obtain corrected directions and corrections.
+
+.. note ::
+
     In the MATLAB version of ``ATaCR``, the "Angle from H1" (Figure 4 in the manual) corresponds to a counter-clockwise rotation of H1 and H2. Here, the angle corresponds to a clockwise rotation and the estimate is chosen to lie within +/- 90 degrees from a phase value of 0. Furthermore, we use a circular mean (as opposed to a linear mean) to calculate the phase, and consider a narrower range of tilt frequencies closer to 0 Hz, where tilt effects are most pronounced. This results in a different plot between the ``OBStools`` version and the MATLAB ``ATaCR`` version, but these differences should not affect the tilt noise removal process.
 
 .. figure:: ../obstools/examples/figures/Figure_6.png

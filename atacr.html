@@ -6,16 +6,16 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ATaCR &mdash; Home 0.2.1 documentation</title>
+  <title>ATaCR &mdash; Home 0.2.2 documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
-      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
 
   
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="_static/documentation_options.js?v=37f418d5"></script>
-      <script src="_static/doctools.js?v=9bcbadda"></script>
-      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="_static/documentation_options.js?v=000c92bf"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
@@ -282,7 +282,7 @@ using the accompanying scripts <code class="docutils literal notranslate"><span 
 <h4>DayNoise<a class="headerlink" href="#daynoise" title="Link to this heading"></a></h4>
 <dl class="py class">
 <dt class="sig sig-object py" id="obstools.atacr.classes.DayNoise">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">obstools.atacr.classes.</span></span><span class="sig-name descname"><span class="pre">DayNoise</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">tr1</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tr2</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">trZ</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">trP</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">window</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">7200.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">overlap</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">key</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/obstools/atacr/classes.html#DayNoise"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#obstools.atacr.classes.DayNoise" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">obstools.atacr.classes.</span></span><span class="sig-name descname"><span class="pre">DayNoise</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">tr1</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tr2</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">trZ</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">trP</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">window</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">7200.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">overlap</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">key</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/obstools/atacr/classes.html#DayNoise"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#obstools.atacr.classes.DayNoise" title="Link to this definition"></a></dt>
 <dd><p>A DayNoise object contains attributes that associate
 three-component raw (or deconvolved) traces, metadata information
 and window parameters. The available methods carry out the quality
@@ -423,12 +423,12 @@ components.</p>
 <p class="rubric">Examples</p>
 <p>Get demo noise data as DayNoise object</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">obstools.atacr</span><span class="w"> </span><span class="kn">import</span> <span class="n">DayNoise</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo data - March 04, 2012, station 7D.M08A</span>
 </pre></div>
 </div>
 <p>Now check its main attributes</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="o">*</span><span class="p">[</span><span class="n">daynoise</span><span class="o">.</span><span class="n">tr1</span><span class="p">,</span> <span class="n">daynoise</span><span class="o">.</span><span class="n">tr2</span><span class="p">,</span> <span class="n">daynoise</span><span class="o">.</span><span class="n">trZ</span><span class="p">,</span> <span class="n">daynoise</span><span class="o">.</span><span class="n">trP</span><span class="p">],</span> <span class="n">sep</span><span class="o">=</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="o">*</span><span class="p">[</span><span class="n">daynoise</span><span class="o">.</span><span class="n">tr1</span><span class="p">,</span> <span class="n">daynoise</span><span class="o">.</span><span class="n">tr2</span><span class="p">,</span> <span class="n">daynoise</span><span class="o">.</span><span class="n">trZ</span><span class="p">,</span> <span class="n">daynoise</span><span class="o">.</span><span class="n">trP</span><span class="p">],</span> <span class="n">sep</span><span class="o">=</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
 <span class="go">7D.M08A..BH1 | 2012-03-04T00:00:00.000000Z - 2012-03-04T23:59:59.800000Z | 5.0 Hz, 432000 samples</span>
 <span class="go">7D.M08A..BH2 | 2012-03-04T00:00:00.000000Z - 2012-03-04T23:59:59.800000Z | 5.0 Hz, 432000 samples</span>
 <span class="go">7D.M08A..BHZ | 2012-03-04T00:00:00.000000Z - 2012-03-04T23:59:59.800000Z | 5.0 Hz, 432000 samples</span>
@@ -438,11 +438,11 @@ components.</p>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="n">overlap</span>
 <span class="go">0.3</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="n">key</span>
-<span class="go">&#39;7D.M08A&#39;</span>
+<span class="go">'7D.M08A'</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="n">ncomp</span>
 <span class="go">4</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="n">tf_list</span>
-<span class="go">{&#39;ZP&#39;: True, &#39;Z1&#39;: True, &#39;Z2-1&#39;: True, &#39;ZP-21&#39;: True, &#39;ZH&#39;: True, &#39;ZP-H&#39;: True}</span>
+<span class="go">{'ZP': True, 'Z1': True, 'Z2-1': True, 'ZP-21': True, 'ZH': True, 'ZP-H': True}</span>
 </pre></div>
 </div>
 <dl class="py method">
@@ -507,7 +507,7 @@ or not (False)</p>
 <p>Perform QC on DayNoise object using default values and plot final
 figure</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">obstools.atacr</span><span class="w"> </span><span class="kn">import</span> <span class="n">DayNoise</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo data - March 04, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="n">QC_daily_spectra</span><span class="p">(</span><span class="n">fig_QC</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 </pre></div>
@@ -584,7 +584,7 @@ from H1, and the spectra for these components</p></li>
 <p>Average spectra for good windows using default values and plot final
 figure</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">obstools.atacr</span><span class="w"> </span><span class="kn">import</span> <span class="n">DayNoise</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo data - March 04, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="n">QC_daily_spectra</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="n">average_daily_spectra</span><span class="p">(</span><span class="n">fig_average</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
@@ -595,9 +595,9 @@ figure</p>
 </figure>
 <p>Print out available attributes of DayNoise object</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="vm">__dict__</span><span class="o">.</span><span class="n">keys</span><span class="p">()</span>
-<span class="go">dict_keys([&#39;tr1&#39;, &#39;tr2&#39;, &#39;trZ&#39;, &#39;trP&#39;, &#39;window&#39;, &#39;overlap&#39;, &#39;key&#39;,</span>
-<span class="go">&#39;dt&#39;, &#39;npts&#39;, &#39;fs&#39;, &#39;year&#39;, &#39;julday&#39;, &#39;tkey&#39;, &#39;ncomp&#39;, &#39;tf_list&#39;,</span>
-<span class="go">&#39;QC&#39;, &#39;av&#39;, &#39;f&#39;, &#39;goodwins&#39;, &#39;power&#39;, &#39;cross&#39;, &#39;rotation&#39;])</span>
+<span class="go">dict_keys(['tr1', 'tr2', 'trZ', 'trP', 'window', 'overlap', 'key',</span>
+<span class="go">'dt', 'npts', 'fs', 'year', 'julday', 'tkey', 'ncomp', 'tf_list',</span>
+<span class="go">'QC', 'av', 'f', 'goodwins', 'power', 'cross', 'rotation'])</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -614,20 +614,20 @@ figure</p>
 <p class="rubric">Examples</p>
 <p>Run demo through all methods</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">obstools.atacr</span><span class="w"> </span><span class="kn">import</span> <span class="n">DayNoise</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo data - March 04, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="n">QC_daily_spectra</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="n">average_daily_spectra</span><span class="p">()</span>
 </pre></div>
 </div>
 <p>Save object</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s1">&#39;daynoise_demo.pkl&#39;</span><span class="p">)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s1">'daynoise_demo.pkl'</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>Check that it has been saved</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">glob</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">glob</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s2">&quot;./daynoise_demo.pkl&quot;</span><span class="p">)</span>
-<span class="go">[&#39;./daynoise_demo.pkl&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">glob</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s2">"./daynoise_demo.pkl"</span><span class="p">)</span>
+<span class="go">['./daynoise_demo.pkl']</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -639,7 +639,7 @@ figure</p>
 <h4>StaNoise<a class="headerlink" href="#stanoise" title="Link to this heading"></a></h4>
 <dl class="py class">
 <dt class="sig sig-object py" id="obstools.atacr.classes.StaNoise">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">obstools.atacr.classes.</span></span><span class="sig-name descname"><span class="pre">StaNoise</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">daylist</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/obstools/atacr/classes.html#StaNoise"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#obstools.atacr.classes.StaNoise" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">obstools.atacr.classes.</span></span><span class="sig-name descname"><span class="pre">StaNoise</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">daylist</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/obstools/atacr/classes.html#StaNoise"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#obstools.atacr.classes.StaNoise" title="Link to this definition"></a></dt>
 <dd><p>A StaNoise object contains attributes that associate
 three-component raw (or deconvolved) traces, metadata information
 and window parameters.</p>
@@ -690,7 +690,7 @@ is deleted from memory</p>
 </div>
 <p>Initialize with DayNoise object</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">obstools.atacr</span><span class="w"> </span><span class="kn">import</span> <span class="n">DayNoise</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo data - March 04, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span> <span class="o">=</span> <span class="n">StaNoise</span><span class="p">(</span><span class="n">daylist</span><span class="o">=</span><span class="p">[</span><span class="n">daynoise</span><span class="p">])</span>
 </pre></div>
@@ -706,7 +706,7 @@ is deleted from memory</p>
 </div>
 <p>Import demo noise data with 4 DayNoise objects</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">obstools.atacr</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaNoise</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span> <span class="o">=</span> <span class="n">StaNoise</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span> <span class="o">=</span> <span class="n">StaNoise</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo data - March 01 to 04, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="n">daylist</span>
 <span class="go">[&lt;obstools.atacr.classes.DayNoise at 0x11e3ce8d0&gt;,</span>
@@ -867,7 +867,7 @@ been called.</p>
 <p class="rubric">Examples</p>
 <p>Initialize demo data</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">obstools.atacr</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaNoise</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span> <span class="o">=</span> <span class="n">StaNoise</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span> <span class="o">=</span> <span class="n">StaNoise</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo data - March 01 to 04, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="n">init</span><span class="p">()</span>
 </pre></div>
@@ -875,12 +875,12 @@ been called.</p>
 <p>Check that <cite>daylist</cite> attribute has been deleted</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="n">daylist</span>
 <span class="gt">Traceback (most recent call last):</span>
-  File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
-<span class="gr">AttributeError</span>: <span class="n">&#39;StaNoise&#39; object has no attribute &#39;daylist&#39;</span>
+  File <span class="nb">"&lt;stdin&gt;"</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
+<span class="gr">AttributeError</span>: <span class="n">'StaNoise' object has no attribute 'daylist'</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="vm">__dict__</span><span class="o">.</span><span class="n">keys</span><span class="p">()</span>
-<span class="go">dict_keys([&#39;initialized&#39;, &#39;c11&#39;, &#39;c22&#39;, &#39;cZZ&#39;, &#39;cPP&#39;, &#39;c12&#39;, &#39;c1Z&#39;,</span>
-<span class="go">&#39;c1P&#39;, &#39;c2Z&#39;, &#39;c2P&#39;, &#39;cZP&#39;, &#39;cHH&#39;, &#39;cHZ&#39;, &#39;cHP&#39;, &#39;phi&#39;, &#39;tilt_dir&#39;,</span>
-<span class="go">&#39;tilt_ang&#39;, &#39;f&#39;, &#39;nwins&#39;, &#39;ncomp&#39;, &#39;key&#39;, &#39;tf_list&#39;, &#39;QC&#39;, &#39;av&#39;])</span>
+<span class="go">dict_keys(['initialized', 'c11', 'c22', 'cZZ', 'cPP', 'c12', 'c1Z',</span>
+<span class="go">'c1P', 'c2Z', 'c2P', 'cZP', 'cHH', 'cHZ', 'cHP', 'phi', 'tilt_dir',</span>
+<span class="go">'tilt_ang', 'f', 'nwins', 'ncomp', 'key', 'tf_list', 'QC', 'av'])</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -922,7 +922,7 @@ debugging</p></li>
 <p class="rubric">Examples</p>
 <p>Import demo data, call method and generate final figure</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">obstools.atacr</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaNoise</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span> <span class="o">=</span> <span class="n">StaNoise</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span> <span class="o">=</span> <span class="n">StaNoise</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo data - March 01 to 04, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="n">QC_sta_spectra</span><span class="p">(</span><span class="n">fig_QC</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="n">QC</span>
@@ -982,7 +982,7 @@ spectra</p></li>
 <p>Average daily spectra for good days using default values and produce
 final figure</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">obstools</span><span class="o">.</span><span class="n">atacr</span> <span class="kn">import</span><span class="w"> </span><span class="nn">StaNoise</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span> <span class="o">=</span> <span class="n">StaNoise</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span> <span class="o">=</span> <span class="n">StaNoise</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo data - March 01 to 04, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="n">QC_sta_spectra</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="n">average_sta_spectra</span><span class="p">()</span>
@@ -1002,20 +1002,20 @@ final figure</p>
 <p class="rubric">Examples</p>
 <p>Run demo through all methods</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">obstools.atacr</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaNoise</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span> <span class="o">=</span> <span class="n">StaNoise</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span> <span class="o">=</span> <span class="n">StaNoise</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo data - March 01 to 04, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="n">QC_sta_spectra</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="n">average_sta_spectra</span><span class="p">()</span>
 </pre></div>
 </div>
 <p>Save object</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s1">&#39;stanoise_demo.pkl&#39;</span><span class="p">)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s1">'stanoise_demo.pkl'</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>Check that it has been saved</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">glob</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">glob</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s2">&quot;./stanoise_demo.pkl&quot;</span><span class="p">)</span>
-<span class="go">[&#39;./stanoise_demo.pkl&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">glob</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s2">"./stanoise_demo.pkl"</span><span class="p">)</span>
+<span class="go">['./stanoise_demo.pkl']</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1027,7 +1027,7 @@ final figure</p>
 <h4>TFNoise<a class="headerlink" href="#tfnoise" title="Link to this heading"></a></h4>
 <dl class="py class">
 <dt class="sig sig-object py" id="obstools.atacr.classes.TFNoise">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">obstools.atacr.classes.</span></span><span class="sig-name descname"><span class="pre">TFNoise</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">objnoise</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/obstools/atacr/classes.html#TFNoise"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#obstools.atacr.classes.TFNoise" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">obstools.atacr.classes.</span></span><span class="sig-name descname"><span class="pre">TFNoise</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">objnoise</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/obstools/atacr/classes.html#TFNoise"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#obstools.atacr.classes.TFNoise" title="Link to this definition"></a></dt>
 <dd><p>A TFNoise object contains attributes that store the transfer function
 information from multiple components (and component combinations).</p>
 <div class="admonition note">
@@ -1092,18 +1092,18 @@ components.</p>
 object must be processed for QC and averaging, otherwise the TFNoise
 object will not initialize.</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">obstools.atacr</span><span class="w"> </span><span class="kn">import</span> <span class="n">DayNoise</span><span class="p">,</span> <span class="n">TFNoise</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo data - March 04, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">tfnoise</span> <span class="o">=</span> <span class="n">TFNoise</span><span class="p">(</span><span class="n">daynoise</span><span class="p">)</span>
 <span class="gt">Traceback (most recent call last):</span>
-  File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
-  File <span class="nb">&quot;/Users/pascalaudet/Softwares/Python/Projects/dev/OBStools/obstools/atacr/classes.py&quot;</span>, line <span class="m">1215</span>, in <span class="n">__init__</span>
+  File <span class="nb">"&lt;stdin&gt;"</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
+  File <span class="nb">"/Users/pascalaudet/Softwares/Python/Projects/dev/OBStools/obstools/atacr/classes.py"</span>, line <span class="m">1215</span>, in <span class="n">__init__</span>
 <span class="gr">Exception</span>: <span class="n">Error: Noise object has not been processed (QC and averaging) - aborting</span>
 </pre></div>
 </div>
 <p>Now re-initialized with a processed DayNoise object</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">obstools.atacr</span><span class="w"> </span><span class="kn">import</span> <span class="n">DayNoise</span><span class="p">,</span> <span class="n">TFNoise</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo data - March 04, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="n">QC_daily_spectra</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="n">average_daily_spectra</span><span class="p">()</span>
@@ -1112,7 +1112,7 @@ object will not initialize.</p>
 </div>
 <p>Initialize a TFNoise object with a processed StaNoise object</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">obstools.atacr</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaNoise</span><span class="p">,</span> <span class="n">TFNoise</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span> <span class="o">=</span> <span class="n">StaNoise</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span> <span class="o">=</span> <span class="n">StaNoise</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo data - March 01 to 04, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="n">QC_sta_spectra</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="n">average_sta_spectra</span><span class="p">()</span>
@@ -1121,7 +1121,7 @@ object will not initialize.</p>
 </div>
 <dl class="py class">
 <dt class="sig sig-object py" id="obstools.atacr.classes.TFNoise.TfDict">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TfDict</span></span><a class="reference internal" href="_modules/obstools/atacr/classes.html#TFNoise.TfDict"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#obstools.atacr.classes.TFNoise.TfDict" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">TfDict</span></span><a class="reference internal" href="_modules/obstools/atacr/classes.html#TFNoise.TfDict"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#obstools.atacr.classes.TFNoise.TfDict" title="Link to this definition"></a></dt>
 <dd></dd></dl>
 
 <dl class="py method">
@@ -1144,26 +1144,26 @@ components (and component combinations) from the averaged
 <p class="rubric">Examples</p>
 <p>Calculate transfer functions for a DayNoise object</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">obstools.atacr</span><span class="w"> </span><span class="kn">import</span> <span class="n">DayNoise</span><span class="p">,</span> <span class="n">TFNoise</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo data - March 04, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="n">QC_daily_spectra</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="n">average_daily_spectra</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">tfnoise</span> <span class="o">=</span> <span class="n">TFNoise</span><span class="p">(</span><span class="n">daynoise</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">tfnoise</span><span class="o">.</span><span class="n">transfer_func</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">tfnoise</span><span class="o">.</span><span class="n">transfunc</span><span class="o">.</span><span class="n">keys</span><span class="p">()</span>
-<span class="go">dict_keys([&#39;ZP&#39;, &#39;Z1&#39;, &#39;Z2-1&#39;, &#39;ZP-21&#39;, &#39;ZH&#39;, &#39;ZP-H&#39;])</span>
+<span class="go">dict_keys(['ZP', 'Z1', 'Z2-1', 'ZP-21', 'ZH', 'ZP-H'])</span>
 </pre></div>
 </div>
 <p>Calculate transfer functions for a StaNoise object</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">obstools.atacr</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaNoise</span><span class="p">,</span> <span class="n">TFNoise</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span> <span class="o">=</span> <span class="n">StaNoise</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span> <span class="o">=</span> <span class="n">StaNoise</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo data - March 01 to 04, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="n">QC_sta_spectra</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="n">average_sta_spectra</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">tfnoise</span> <span class="o">=</span> <span class="n">TFNoise</span><span class="p">(</span><span class="n">stanoise</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">tfnoise</span><span class="o">.</span><span class="n">transfer_func</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">tfnoise</span><span class="o">.</span><span class="n">transfunc</span><span class="o">.</span><span class="n">keys</span><span class="p">()</span>
-<span class="go">dict_keys([&#39;ZP&#39;, &#39;Z1&#39;, &#39;Z2-1&#39;, &#39;ZP-21&#39;])</span>
+<span class="go">dict_keys(['ZP', 'Z1', 'Z2-1', 'ZP-21'])</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1180,13 +1180,13 @@ components (and component combinations) from the averaged
 <p class="rubric">Examples</p>
 <p>Run demo through all methods</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">obstools.atacr</span><span class="w"> </span><span class="kn">import</span> <span class="n">DayNoise</span><span class="p">,</span> <span class="n">StaNoise</span><span class="p">,</span> <span class="n">TFNoise</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo data - March 04, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="n">QC_daily_spectra</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="n">average_daily_spectra</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">tfnoise_day</span> <span class="o">=</span> <span class="n">TFNoise</span><span class="p">(</span><span class="n">daynoise</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">tfnoise_day</span><span class="o">.</span><span class="n">transfer_func</span><span class="p">()</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span> <span class="o">=</span> <span class="n">StaNoise</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span> <span class="o">=</span> <span class="n">StaNoise</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo data - March 01 to 04, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="n">QC_sta_spectra</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="n">average_sta_spectra</span><span class="p">()</span>
@@ -1195,16 +1195,16 @@ components (and component combinations) from the averaged
 </pre></div>
 </div>
 <p>Save object</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">tfnoise_day</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s1">&#39;tf_daynoise_demo.pkl&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">tfnoise_sta</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s1">&#39;tf_stanoise_demo.pkl&#39;</span><span class="p">)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">tfnoise_day</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s1">'tf_daynoise_demo.pkl'</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">tfnoise_sta</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s1">'tf_stanoise_demo.pkl'</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>Check that everything has been saved</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">glob</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">glob</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s2">&quot;./tf_daynoise_demo.pkl&quot;</span><span class="p">)</span>
-<span class="go">[&#39;./tf_daynoise_demo.pkl&#39;]</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">glob</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s2">&quot;./tf_stanoise_demo.pkl&quot;</span><span class="p">)</span>
-<span class="go">[&#39;./tf_stanoise_demo.pkl&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">glob</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s2">"./tf_daynoise_demo.pkl"</span><span class="p">)</span>
+<span class="go">['./tf_daynoise_demo.pkl']</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">glob</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s2">"./tf_stanoise_demo.pkl"</span><span class="p">)</span>
+<span class="go">['./tf_stanoise_demo.pkl']</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1216,7 +1216,7 @@ components (and component combinations) from the averaged
 <h4>EventStream<a class="headerlink" href="#eventstream" title="Link to this heading"></a></h4>
 <dl class="py class">
 <dt class="sig sig-object py" id="obstools.atacr.classes.EventStream">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">obstools.atacr.classes.</span></span><span class="sig-name descname"><span class="pre">EventStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">tr1=&lt;obspy.core.trace.Trace</span> <span class="pre">object&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tr2=&lt;obspy.core.trace.Trace</span> <span class="pre">object&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">trZ=&lt;obspy.core.trace.Trace</span> <span class="pre">object&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">trP=&lt;obspy.core.trace.Trace</span> <span class="pre">object&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">correct=False</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/obstools/atacr/classes.html#EventStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#obstools.atacr.classes.EventStream" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">obstools.atacr.classes.</span></span><span class="sig-name descname"><span class="pre">EventStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">tr1</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">&lt;obspy.core.trace.Trace</span> <span class="pre">object&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tr2</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">&lt;obspy.core.trace.Trace</span> <span class="pre">object&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">trZ</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">&lt;obspy.core.trace.Trace</span> <span class="pre">object&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">trP</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">&lt;obspy.core.trace.Trace</span> <span class="pre">object&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">correct</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/obstools/atacr/classes.html#EventStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#obstools.atacr.classes.EventStream" title="Link to this definition"></a></dt>
 <dd><p>An EventStream object contains attributes that store station-event
 metadata and methods for applying the transfer functions to the various
 components and produce corrected/cleaned vertical components.</p>
@@ -1343,11 +1343,11 @@ components. This is determined during initialization.</p>
 <p class="rubric">Examples</p>
 <p>Get demo earthquake data as EventStream object</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">obstools.atacr</span><span class="w"> </span><span class="kn">import</span> <span class="n">EventStream</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">evstream</span> <span class="o">=</span> <span class="n">EventStream</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">evstream</span> <span class="o">=</span> <span class="n">EventStream</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo earthquake data - March 09, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">evstream</span><span class="o">.</span><span class="vm">__dict__</span><span class="o">.</span><span class="n">keys</span><span class="p">()</span>
-<span class="go">dict_keys([&#39;tr1&#39;, &#39;tr2&#39;, &#39;trZ&#39;, &#39;trP, &#39;key&#39;, &#39;evtime&#39;,</span>
-<span class="go">&#39;tstamp&#39;, &#39;prefix&#39;, &#39;npts&#39;, fs&#39;, &#39;dt&#39;, &#39;ncomp&#39;, &#39;ev_list&#39;])</span>
+<span class="go">dict_keys(['tr1', 'tr2', 'trZ', 'trP, 'key', 'evtime',</span>
+<span class="go">'tstamp', 'prefix', 'npts', fs', 'dt', 'ncomp', 'ev_list'])</span>
 </pre></div>
 </div>
 <p>Plot the raw traces</p>
@@ -1361,7 +1361,7 @@ components. This is determined during initialization.</p>
 </figure>
 <dl class="py class">
 <dt class="sig sig-object py" id="obstools.atacr.classes.EventStream.CorrectDict">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CorrectDict</span></span><a class="reference internal" href="_modules/obstools/atacr/classes.html#EventStream.CorrectDict"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#obstools.atacr.classes.EventStream.CorrectDict" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">CorrectDict</span></span><a class="reference internal" href="_modules/obstools/atacr/classes.html#EventStream.CorrectDict"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#obstools.atacr.classes.EventStream.CorrectDict" title="Link to this definition"></a></dt>
 <dd></dd></dl>
 
 <dl class="py method">
@@ -1395,13 +1395,13 @@ single day of noise, say corresponding to the noise recorded on March
 same day at that of the recorded earthquake to avoid bias in the
 correction.</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">obstools.atacr</span><span class="w"> </span><span class="kn">import</span> <span class="n">DayNoise</span><span class="p">,</span> <span class="n">TFNoise</span><span class="p">,</span> <span class="n">EventStream</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span> <span class="o">=</span> <span class="n">DayNoise</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo data - March 04, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="n">QC_daily_spectra</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">daynoise</span><span class="o">.</span><span class="n">average_daily_spectra</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">tfnoise_day</span> <span class="o">=</span> <span class="n">TFNoise</span><span class="p">(</span><span class="n">daynoise</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">tfnoise_day</span><span class="o">.</span><span class="n">transfer_func</span><span class="p">()</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">evstream</span> <span class="o">=</span> <span class="n">EventStream</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">evstream</span> <span class="o">=</span> <span class="n">EventStream</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo earthquake data - March 09, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">evstream</span><span class="o">.</span><span class="n">correct_data</span><span class="p">(</span><span class="n">tfnoise_day</span><span class="p">)</span>
 </pre></div>
@@ -1417,13 +1417,13 @@ correction.</p>
 </figure>
 <p>Carry out the same exercise but this time using a StaNoise object</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">obstools.atacr</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaNoise</span><span class="p">,</span> <span class="n">TFNoise</span><span class="p">,</span> <span class="n">EventStream</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span> <span class="o">=</span> <span class="n">StaNoise</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span> <span class="o">=</span> <span class="n">StaNoise</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo data - March 01 to 04, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="n">QC_sta_spectra</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stanoise</span><span class="o">.</span><span class="n">average_sta_spectra</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">tfnoise_sta</span> <span class="o">=</span> <span class="n">TFNoise</span><span class="p">(</span><span class="n">stanoise</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">tfnoise_sta</span><span class="o">.</span><span class="n">transfer_func</span><span class="p">()</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">evstream</span> <span class="o">=</span> <span class="n">EventStream</span><span class="p">(</span><span class="s1">&#39;demo&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">evstream</span> <span class="o">=</span> <span class="n">EventStream</span><span class="p">(</span><span class="s1">'demo'</span><span class="p">)</span>
 <span class="go">Uploading demo earthquake data - March 09, 2012, station 7D.M08A</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">evstream</span><span class="o">.</span><span class="n">correct_data</span><span class="p">(</span><span class="n">tfnoise_sta</span><span class="p">)</span>
 </pre></div>
@@ -1458,13 +1458,13 @@ event windows.</p>
 <p>Following from the example outlined in method
 <a class="reference internal" href="#obstools.atacr.classes.EventStream.correct_data" title="obstools.atacr.classes.EventStream.correct_data"><code class="xref py py-func docutils literal notranslate"><span class="pre">correct_data()</span></code></a>, we simply
 save the final object</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">evstream</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s1">&#39;evstream_demo.pkl&#39;</span><span class="p">)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">evstream</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s1">'evstream_demo.pkl'</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>Check that object has been saved</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">glob</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">glob</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s2">&quot;./evstream_demo.pkl&quot;</span><span class="p">)</span>
-<span class="go">[&#39;./evstream_demo.pkl&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">glob</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s2">"./evstream_demo.pkl"</span><span class="p">)</span>
+<span class="go">['./evstream_demo.pkl']</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1479,7 +1479,7 @@ save the final object</p>
 <h4>Power<a class="headerlink" href="#power" title="Link to this heading"></a></h4>
 <dl class="py class">
 <dt class="sig sig-object py" id="obstools.atacr.classes.Power">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">obstools.atacr.classes.</span></span><span class="sig-name descname"><span class="pre">Power</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">c11</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">c22</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cZZ</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cPP</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/obstools/atacr/classes.html#Power"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#obstools.atacr.classes.Power" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">obstools.atacr.classes.</span></span><span class="sig-name descname"><span class="pre">Power</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">c11</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">c22</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cZZ</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cPP</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/obstools/atacr/classes.html#Power"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#obstools.atacr.classes.Power" title="Link to this definition"></a></dt>
 <dd><p>Container for power spectra for each component, with any shape</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="obstools.atacr.classes.Power.c11">
@@ -1532,7 +1532,7 @@ save the final object</p>
 <h4>Cross<a class="headerlink" href="#cross" title="Link to this heading"></a></h4>
 <dl class="py class">
 <dt class="sig sig-object py" id="obstools.atacr.classes.Cross">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">obstools.atacr.classes.</span></span><span class="sig-name descname"><span class="pre">Cross</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">c12</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">c1Z</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">c1P</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">c2Z</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">c2P</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cZP</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/obstools/atacr/classes.html#Cross"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#obstools.atacr.classes.Cross" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">obstools.atacr.classes.</span></span><span class="sig-name descname"><span class="pre">Cross</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">c12</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">c1Z</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">c1P</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">c2Z</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">c2P</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cZP</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/obstools/atacr/classes.html#Cross"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#obstools.atacr.classes.Cross" title="Link to this definition"></a></dt>
 <dd><p>Container for cross-power spectra for each component pairs, with any shape</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="obstools.atacr.classes.Cross.c12">
@@ -1607,7 +1607,7 @@ save the final object</p>
 <h4>Rotation<a class="headerlink" href="#rotation" title="Link to this heading"></a></h4>
 <dl class="py class">
 <dt class="sig sig-object py" id="obstools.atacr.classes.Rotation">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">obstools.atacr.classes.</span></span><span class="sig-name descname"><span class="pre">Rotation</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">cHH</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cHZ</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cHP</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">coh</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ph</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ad</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tilt_dir</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tilt_ang</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">coh_value</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">phase_value</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">admit_value</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">phi</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/obstools/atacr/classes.html#Rotation"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#obstools.atacr.classes.Rotation" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">obstools.atacr.classes.</span></span><span class="sig-name descname"><span class="pre">Rotation</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">cHH</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cHZ</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cHP</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">coh</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ph</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ad</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tilt_dir</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tilt_ang</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">coh_value</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">phase_value</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">admit_value</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">phi</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/obstools/atacr/classes.html#Rotation"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#obstools.atacr.classes.Rotation" title="Link to this definition"></a></dt>
 <dd><p>Container for rotated spectra, with any shape</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="obstools.atacr.classes.Rotation.cHH">
@@ -1895,10 +1895,14 @@ as a function of azimuth CW from H1</p></li>
 <li><p><strong>ad</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">ndarray</span></code>) – Mean admittance value between rotated H and Z components,
 as a function of azimuth CW from H1</p></li>
 <li><p><strong>phi</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">ndarray</span></code>) – Array of azimuths CW from H1 considered</p></li>
-<li><p><strong>tilt_dir</strong> (<em>float</em>) – Tilt direction (azimuth CW from H1) at maximum coherence
-between rotated H1 and Z</p></li>
-<li><p><strong>tilt_ang</strong> (<em>float</em>) – Tilt angle (down from HZ/3) at maximum coherence
-between rotated H1 and Z</p></li>
+<li><p><strong>tilt_dir</strong> (<em>float</em>) – Tilt direction, in degrees in [0, 360) clockwise from H1 (with H2
+90 degrees clockwise from H1), at maximum coherence between rotated
+H and Z. It is the horizontal direction toward which the top of the
+Z component leans, i.e. the direction where rotated H and Z are in
+phase. Values from versions before 0.2.2 correspond to
+<code class="docutils literal notranslate"><span class="pre">(360</span> <span class="pre">-</span> <span class="pre">tilt_dir)</span> <span class="pre">%</span> <span class="pre">360</span></code>.</p></li>
+<li><p><strong>tilt_ang</strong> (<em>float</em>) – Tilt angle of the Z component away from vertical, in degrees
+(arctan of the H-Z admittance at the tilt direction)</p></li>
 <li><p><strong>coh_value</strong> (<em>float</em>) – Mean coherence value at tilt direction</p></li>
 <li><p><strong>phase_value</strong> (<em>float</em>) – Mean phase value at tilt direction</p></li>
 <li><p><strong>admit_value</strong> (<em>float</em>) – Mean admittance value at tilt direction</p></li>
@@ -1991,18 +1995,30 @@ of a boxcar function with the PSD</p>
 <dl class="py function">
 <dt class="sig sig-object py" id="obstools.atacr.utils.rotate_dir">
 <span class="sig-prename descclassname"><span class="pre">obstools.atacr.utils.</span></span><span class="sig-name descname"><span class="pre">rotate_dir</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">theta</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/obstools/atacr/utils.html#rotate_dir"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#obstools.atacr.utils.rotate_dir" title="Link to this definition"></a></dt>
-<dd><p>Rotates (x, y) data clockwise by an angle theta. Returns the
-rotated component y.</p>
+<dd><p>Projects horizontal data onto the direction at an angle theta,
+measured clockwise from the <cite>y</cite> axis (seen from above), where the
+<cite>x</cite> axis is 90 degrees clockwise from <cite>y</cite>. Call it as
+<code class="docutils literal notranslate"><span class="pre">rotate_dir(ft2,</span> <span class="pre">ft1,</span> <span class="pre">theta)</span></code> so that <cite>y</cite> = H1 and <cite>x</cite> = H2
+(H2 is 90 degrees clockwise from H1, as E is from N). The returned
+component is <code class="docutils literal notranslate"><span class="pre">cos(theta)*y</span> <span class="pre">+</span> <span class="pre">sin(theta)*x</span></code>, so theta = 90 returns H2.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Before version 0.2.2 this function returned
+<code class="docutils literal notranslate"><span class="pre">cos(theta)*y</span> <span class="pre">-</span> <span class="pre">sin(theta)*x</span></code>, i.e., the angle was effectively
+counter-clockwise from H1, although tilt directions were documented
+as clockwise from H1. A tilt direction <code class="docutils literal notranslate"><span class="pre">d_old</span></code> obtained with an
+older version corresponds to <code class="docutils literal notranslate"><span class="pre">(360</span> <span class="pre">-</span> <span class="pre">d_old)</span> <span class="pre">%</span> <span class="pre">360</span></code> now.</p>
+</div>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><strong>x</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">ndarray</span></code>) – Array of values along the <cite>x</cite> coordinate</p></li>
-<li><p><strong>y</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">ndarray</span></code>) – Array of values along the <cite>y</cite> coordinate</p></li>
-<li><p><strong>theta</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">ndarray</span></code>) – Angle in degrees</p></li>
+<li><p><strong>x</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">ndarray</span></code>) – Array of values along the <cite>x</cite> coordinate (H2)</p></li>
+<li><p><strong>y</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">ndarray</span></code>) – Array of values along the <cite>y</cite> coordinate (H1)</p></li>
+<li><p><strong>theta</strong> (<em>float</em>) – Angle in degrees, clockwise from <cite>y</cite> (H1)</p></li>
 </ul>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
-<dd class="field-even"><p><strong>y_rotated</strong> – Rotated array of component <cite>y</cite></p>
+<dd class="field-even"><p><strong>y_rotated</strong> – Component along the direction theta</p>
 </dd>
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
 <dd class="field-odd"><p><code class="xref py py-class docutils literal notranslate"><span class="pre">ndarray</span></code></p>
@@ -2250,7 +2266,7 @@ station code. The database is provided as a <code class="docutils literal notran
 ###########################################################################
 #      _                     _                 _        _       _         #
 #   __| | _____      ___ __ | | ___   __ _  __| |    __| | __ _| |_ __ _  #
-#  / _` |/ _ \ \ /\ / / &#39;_ \| |/ _ \ / _` |/ _` |   / _` |/ _` | __/ _` | #
+#  / _` |/ _ \ \ /\ / / '_ \| |/ _ \ / _` |/ _` |   / _` |/ _` | __/ _` | #
 # | (_| | (_) \ V  V /| | | | | (_) | (_| | (_| |  | (_| | (_| | || (_| | #
 #  \__,_|\___/ \_/\_/ |_| |_|_|\___/ \__,_|\__,_|___\__,_|\__,_|\__\__,_| #
 #                                              |_____|                    #
@@ -2284,13 +2300,13 @@ Server Settings:
 
   --server SERVER       Base URL of FDSN web service compatible server (e.g.
                         “http://service.iris.edu”) or key string for recognized server (one
-                        of &#39;AUSPASS&#39;, &#39;BGR&#39;, &#39;EARTHSCOPE&#39;, &#39;EIDA&#39;, &#39;EMSC&#39;, &#39;ETH&#39;, &#39;GEOFON&#39;,
-                        &#39;GEONET&#39;, &#39;GFZ&#39;, &#39;ICGC&#39;, &#39;IESDMC&#39;, &#39;INGV&#39;, &#39;IPGP&#39;, &#39;IRIS&#39;, &#39;IRISPH5&#39;,
-                        &#39;ISC&#39;, &#39;KNMI&#39;, &#39;KOERI&#39;, &#39;LMU&#39;, &#39;NCEDC&#39;, &#39;NIEP&#39;, &#39;NOA&#39;, &#39;NRCAN&#39;,
-                        &#39;ODC&#39;, &#39;ORFEUS&#39;, &#39;RASPISHAKE&#39;, &#39;RESIF&#39;, &#39;RESIFPH5&#39;, &#39;SCEDC&#39;,
-                        &#39;TEXNET&#39;, &#39;UIB-NORSAR&#39;, &#39;USGS&#39;, &#39;USP&#39;). [Default &#39;IRIS&#39;]
+                        of 'AUSPASS', 'BGR', 'EARTHSCOPE', 'EIDA', 'EMSC', 'ETH', 'GEOFON',
+                        'GEONET', 'GFZ', 'ICGC', 'IESDMC', 'INGV', 'IPGP', 'IRIS', 'IRISPH5',
+                        'ISC', 'KNMI', 'KOERI', 'LMU', 'NCEDC', 'NIEP', 'NOA', 'NRCAN',
+                        'ODC', 'ORFEUS', 'RASPISHAKE', 'RESIF', 'RESIFPH5', 'SCEDC',
+                        'TEXNET', 'UIB-NORSAR', 'USGS', 'USP'). [Default 'IRIS']
   --user-auth USERAUTH  Authentification Username and Password for the waveform server
-                        (--user-auth=&#39;username:authpassword&#39;) to access and download
+                        (--user-auth='username:authpassword') to access and download
                         restricted data. [Default no user and password]
   --eida-token TOKENFILE
                         Token for EIDA authentication mechanism, see http://geofon.gfz-
@@ -2310,7 +2326,7 @@ Local Data Settings:
                         the --server settings.
   --dtype DTYPE         Specify the data archive file type, either SAC or MSEED. Note the
                         default behaviour is to search for SAC files. Local archive files
-                        must have extensions of &#39;.SAC&#39; or &#39;.MSEED&#39;. These are case dependent,
+                        must have extensions of '.SAC' or '.MSEED'. These are case dependent,
                         so specify the correct case here.
 
 Frequency Settings:
@@ -2318,8 +2334,8 @@ Frequency Settings:
 
   --sampling-rate NEW_SAMPLING_RATE
                         Specify new sampling rate (float, in Hz). [Default 5.]
-  --units UNITS         Choose the output seismogram units. Options are: &#39;DISP&#39;, &#39;VEL&#39;,
-                        &#39;ACC&#39;. [Default &#39;DISP&#39;]
+  --units UNITS         Choose the output seismogram units. Options are: 'DISP', 'VEL',
+                        'ACC'. [Default 'DISP']
   --pre-filt PRE_FILT   Specify four comma-separated corner frequencies (float, in Hz) for
                         deconvolution pre-filter. [Default 0.001,0.005,45.,50.]
 
@@ -2352,7 +2368,7 @@ is provided as a <code class="docutils literal notranslate"><span class="pre">St
 #################################################################
 #      _       _ _                               _              #
 #   __| | __ _(_) |_   _     ___ _ __   ___  ___| |_ _ __ __ _  #
-#  / _` |/ _` | | | | | |   / __| &#39;_ \ / _ \/ __| __| &#39;__/ _` | #
+#  / _` |/ _` | | | | | |   / __| '_ \ / _ \/ __| __| '__/ _` | #
 # | (_| | (_| | | | |_| |   \__ \ |_) |  __/ (__| |_| | | (_| | #
 #  \__,_|\__,_|_|_|\__, |___|___/ .__/ \___|\___|\__|_|  \__,_| #
 #                  |___/_____|  |_|                             #
@@ -2403,7 +2419,7 @@ Parameter Settings:
                      hours)]
   --overlap OVERLAP  Specify fraction of overlap between windows. [Default 0.3
                      (or 30 percent)]
-  --minwin MINWIN    Specify minimum number of &#39;good&#39; windows in any given day
+  --minwin MINWIN    Specify minimum number of 'good' windows in any given day
                      to continue with analysis. [Default 10]
   --flag-freqs PD    Specify comma-separated frequency limits (float, in Hz) over which to
                      calculate spectral features used in flagging the bad windows. [Default
@@ -2433,8 +2449,8 @@ Figure Settings:
   --save-fig         Set this option if you wish to save the figure(s).
                      [Default does not save figure]
   --format FORM      Specify format of figure. Can be any one of the
-                     validmatplotlib formats: &#39;png&#39;, &#39;jpg&#39;, &#39;eps&#39;, &#39;pdf&#39;.
-                     [Default &#39;png&#39;]
+                     validmatplotlib formats: 'png', 'jpg', 'eps', 'pdf'.
+                     [Default 'png']
 </pre></div>
 </div>
 </section>
@@ -2456,7 +2472,7 @@ The database is provided as a <code class="docutils literal notranslate"><span c
 ###################################################################
 #       _                                          _              #
 #   ___| | ___  __ _ _ __      ___ _ __   ___  ___| |_ _ __ __ _  #
-#  / __| |/ _ \/ _` | &#39;_ \    / __| &#39;_ \ / _ \/ __| __| &#39;__/ _` | #
+#  / __| |/ _ \/ _` | '_ \    / __| '_ \ / _ \/ __| __| '__/ _` | #
 # | (__| |  __/ (_| | | | |   \__ \ |_) |  __/ (__| |_| | | (_| | #
 #  \___|_|\___|\__,_|_| |_|___|___/ .__/ \___|\___|\__|_|  \__,_| #
 #                        |_____|  |_|                             #
@@ -2520,8 +2536,8 @@ Figure Settings:
   --save-fig       Set this option if you wish to save the figure(s). [Default
                    does not save figure]
   --format FORM    Specify format of figure. Can be any one of the
-                   validmatplotlib formats: &#39;png&#39;, &#39;jpg&#39;, &#39;eps&#39;, &#39;pdf&#39;.
-                   [Default &#39;png&#39;]
+                   validmatplotlib formats: 'png', 'jpg', 'eps', 'pdf'.
+                   [Default 'png']
 </pre></div>
 </div>
 </section>
@@ -2543,7 +2559,7 @@ provided as a <code class="docutils literal notranslate"><span class="pre">StDb<
 #######################################################################################
 #  _                        __             __                  _   _                  #
 # | |_ _ __ __ _ _ __  ___ / _| ___ _ __  / _|_   _ _ __   ___| |_(_) ___  _ __  ___  #
-# | __| &#39;__/ _` | &#39;_ \/ __| |_ / _ \ &#39;__|| |_| | | | &#39;_ \ / __| __| |/ _ \| &#39;_ \/ __| #
+# | __| '__/ _` | '_ \/ __| |_ / _ \ '__|| |_| | | | '_ \ / __| __| |/ _ \| '_ \/ __| #
 # | |_| | | (_| | | | \__ \  _|  __/ |   |  _| |_| | | | | (__| |_| | (_) | | | \__ \ #
 #  \__|_|  \__,_|_| |_|___/_|  \___|_|___|_|  \__,_|_| |_|\___|\__|_|\___/|_| |_|___/ #
 #                                   |_____|                                           #
@@ -2603,8 +2619,8 @@ Figure Settings:
   --save-fig       Set this option if you wish to save the figure(s). [Default
                    does not save figure]
   --format FORM    Specify format of figure. Can be any one of the
-                   validmatplotlib formats: &#39;png&#39;, &#39;jpg&#39;, &#39;eps&#39;, &#39;pdf&#39;.
-                   [Default &#39;png&#39;]
+                   validmatplotlib formats: 'png', 'jpg', 'eps', 'pdf'.
+                   [Default 'png']
 </pre></div>
 </div>
 </section>
@@ -2625,7 +2641,7 @@ station code. The database is provided as a <code class="docutils literal notran
 ###############################################################################
 #      _                     _                 _                         _    #
 #   __| | _____      ___ __ | | ___   __ _  __| |    _____   _____ _ __ | |_  #
-#  / _` |/ _ \ \ /\ / / &#39;_ \| |/ _ \ / _` |/ _` |   / _ \ \ / / _ \ &#39;_ \| __| #
+#  / _` |/ _ \ \ /\ / / '_ \| |/ _ \ / _` |/ _` |   / _ \ \ / / _ \ '_ \| __| #
 # | (_| | (_) \ V  V /| | | | | (_) | (_| | (_| |  |  __/\ V /  __/ | | | |_  #
 #  \__,_|\___/ \_/\_/ |_| |_|_|\___/ \__,_|\__,_|___\___| \_/ \___|_| |_|\__| #
 #                                              |_____|                        #
@@ -2658,13 +2674,13 @@ Server Settings:
 
   --server SERVER       Base URL of FDSN web service compatible server (e.g.
                         “http://service.iris.edu”) or key string for recognized server (one
-                        of &#39;AUSPASS&#39;, &#39;BGR&#39;, &#39;EARTHSCOPE&#39;, &#39;EIDA&#39;, &#39;EMSC&#39;, &#39;ETH&#39;, &#39;GEOFON&#39;,
-                        &#39;GEONET&#39;, &#39;GFZ&#39;, &#39;ICGC&#39;, &#39;IESDMC&#39;, &#39;INGV&#39;, &#39;IPGP&#39;, &#39;IRIS&#39;, &#39;IRISPH5&#39;,
-                        &#39;ISC&#39;, &#39;KNMI&#39;, &#39;KOERI&#39;, &#39;LMU&#39;, &#39;NCEDC&#39;, &#39;NIEP&#39;, &#39;NOA&#39;, &#39;NRCAN&#39;,
-                        &#39;ODC&#39;, &#39;ORFEUS&#39;, &#39;RASPISHAKE&#39;, &#39;RESIF&#39;, &#39;RESIFPH5&#39;, &#39;SCEDC&#39;,
-                        &#39;TEXNET&#39;, &#39;UIB-NORSAR&#39;, &#39;USGS&#39;, &#39;USP&#39;). [Default &#39;IRIS&#39;]
+                        of 'AUSPASS', 'BGR', 'EARTHSCOPE', 'EIDA', 'EMSC', 'ETH', 'GEOFON',
+                        'GEONET', 'GFZ', 'ICGC', 'IESDMC', 'INGV', 'IPGP', 'IRIS', 'IRISPH5',
+                        'ISC', 'KNMI', 'KOERI', 'LMU', 'NCEDC', 'NIEP', 'NOA', 'NRCAN',
+                        'ODC', 'ORFEUS', 'RASPISHAKE', 'RESIF', 'RESIFPH5', 'SCEDC',
+                        'TEXNET', 'UIB-NORSAR', 'USGS', 'USP'). [Default 'IRIS']
   --user-auth USERAUTH  Authentification Username and Password for the waveform server
-                        (--user-auth=&#39;username:authpassword&#39;) to access and download
+                        (--user-auth='username:authpassword') to access and download
                         restricted data. [Default no user and password]
   --eida-token TOKENFILE
                         Token for EIDA authentication mechanism, see http://geofon.gfz-
@@ -2684,7 +2700,7 @@ Local Data Settings:
                         the --server settings.
   --dtype DTYPE         Specify the data archive file type, either SAC or MSEED. Note the
                         default behaviour is to search for SAC files. Local archive files
-                        must have extensions of &#39;.SAC&#39; or &#39;.MSEED&#39;. These are case dependent,
+                        must have extensions of '.SAC' or '.MSEED'. These are case dependent,
                         so specify the correct case here.
 
 Frequency Settings:
@@ -2692,8 +2708,8 @@ Frequency Settings:
 
   --sampling-rate NEW_SAMPLING_RATE
                         Specify new sampling rate (float, in Hz). [Default 5.]
-  --units UNITS         Choose the output seismogram units. Options are: &#39;DISP&#39;, &#39;VEL&#39;,
-                        &#39;ACC&#39;. [Default &#39;DISP&#39;]
+  --units UNITS         Choose the output seismogram units. Options are: 'DISP', 'VEL',
+                        'ACC'. [Default 'DISP']
   --pre-filt PRE_FILT   Specify four comma-separated corner frequencies (float, in Hz) for
                         deconvolution pre-filter. [Default 0.001,0.005,45.,50.]
   --window WINDOW       Specify window length in seconds. Default value is highly
@@ -2744,7 +2760,7 @@ a single day (from <code class="docutils literal notranslate"><span class="pre">
 ##################################################################
 #                               _                           _    #
 #   ___ ___  _ __ _ __ ___  ___| |_     _____   _____ _ __ | |_  #
-#  / __/ _ \| &#39;__| &#39;__/ _ \/ __| __|   / _ \ \ / / _ \ &#39;_ \| __| #
+#  / __/ _ \| '__| '__/ _ \/ __| __|   / _ \ \ / / _ \ '_ \| __| #
 # | (_| (_) | |  | | |  __/ (__| |_   |  __/\ V /  __/ | | | |_  #
 #  \___\___/|_|  |_|  \___|\___|\__|___\___| \_/ \___|_| |_|\__| #
 #                                 |_____|                        #
@@ -2759,7 +2775,7 @@ data can be those obtained from the daily spectra (i.e., from
 `atacr_daily_spectra`) or those obtained from the averaged noise spectra
 (i.e., from `atacr_clean_spectra`). Flags are available to specify the source
 of data to use as well as the time range for given events. The stations are
-processed one by one and the data are stored to disk in a new &#39;CORRECTED&#39;
+processed one by one and the data are stored to disk in a new 'CORRECTED'
 folder.
 
 positional arguments:
@@ -2812,8 +2828,8 @@ Figure Settings:
   --save-fig       Set this option if you wish to save the figure(s). [Default
                    does not save figure]
   --format FORM    Specify format of figure. Can be any one of the
-                   validmatplotlib formats: &#39;png&#39;, &#39;jpg&#39;, &#39;eps&#39;, &#39;pdf&#39;.
-                   [Default &#39;png&#39;]
+                   validmatplotlib formats: 'png', 'jpg', 'eps', 'pdf'.
+                   [Default 'png']
 </pre></div>
 </div>
 </section>
@@ -2879,7 +2895,7 @@ following line with the option <code class="docutils literal notranslate"><span 
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span>###########################################################################
 #      _                     _                 _        _       _         #
 #   __| | _____      ___ __ | | ___   __ _  __| |    __| | __ _| |_ __ _  #
-#  / _` |/ _ \ \ /\ / / &#39;_ \| |/ _ \ / _` |/ _` |   / _` |/ _` | __/ _` | #
+#  / _` |/ _ \ \ /\ / / '_ \| |/ _ \ / _` |/ _` |   / _` |/ _` | __/ _` | #
 # | (_| | (_) \ V  V /| | | | | (_) | (_| | (_| |  | (_| | (_| | || (_| | #
 #  \__,_|\___/ \_/\_/ |_| |_|_|\___/ \__,_|\__,_|___\__,_|\__,_|\__\__,_| #
 #                                              |_____|                    #
@@ -2887,7 +2903,7 @@ following line with the option <code class="docutils literal notranslate"><span 
 ###########################################################################
 
 
-Path to DATA/7D.M08A doesn&#39;t exist - creating it
+Path to DATA/7D.M08A doesn't exist - creating it
 
 |===============================================|
 |===============================================|
@@ -2958,7 +2974,7 @@ We can therefore type in a terminal:</p>
 #################################################################
 #      _       _ _                               _              #
 #   __| | __ _(_) |_   _     ___ _ __   ___  ___| |_ _ __ __ _  #
-#  / _` |/ _` | | | | | |   / __| &#39;_ \ / _ \/ __| __| &#39;__/ _` | #
+#  / _` |/ _` | | | | | |   / __| '_ \ / _ \/ __| __| '__/ _` | #
 # | (_| | (_| | | | |_| |   \__ \ |_) |  __/ (__| |_| | | (_| | #
 #  \__,_|\__,_|_|_|\__, |___|___/ .__/ \___|\___|\__|_|  \__,_| #
 #                  |___/_____|  |_|                             #
@@ -3049,7 +3065,7 @@ therefore using all available data) and plot the results, we can type in a termi
 ###################################################################
 #       _                                          _              #
 #   ___| | ___  __ _ _ __      ___ _ __   ___  ___| |_ _ __ __ _  #
-#  / __| |/ _ \/ _` | &#39;_ \    / __| &#39;_ \ / _ \/ __| __| &#39;__/ _` | #
+#  / __| |/ _ \/ _` | '_ \    / __| '_ \ / _ \/ __| __| '__/ _` | #
 # | (__| |  __/ (_| | | | |   \__ \ |_) |  __/ (__| |_| | | (_| | #
 #  \___|_|\___|\__,_|_| |_|___|___/ .__/ \___|\___|\__|_|  \__,_| #
 #                        |_____|  |_|                             #
@@ -3111,6 +3127,26 @@ of azimuth measured clockwise from the H1 component. (Middle) Phase as a functio
 (Right) Admittance and related tilt angle as a function of the azimuth. Dotted lines indicate estimates for “bad” days (i.e., with too few good windows).
 (Bottom) Tilt direction, tilt angle and maximum coherence as a function of time. Symbols marked by an “x” indicate estimates for “bad” days.
 The legends show the mean and 2-sigma error on the “good” estimates.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><strong>Tilt orientation convention.</strong> The tilt direction is given in degrees
+in [0, 360), clockwise from H1, assuming that H2 is 90 degrees clockwise
+from H1 (as E is from N) and that Z is positive up. It is the horizontal
+direction toward which the top of the Z component leans, which is the
+direction where the rotated horizontal and Z are in phase (phase within
++/- 90 degrees of 0). The tilt angle is the angle of Z away from vertical,
+from the arctangent of the H-Z admittance at that direction.</p>
+<p><strong>Change in version 0.2.2.</strong> Earlier versions rotated the horizontals
+counter-clockwise from H1 while labelling the result as clockwise, so
+tilt directions computed with versions up to 0.2.1 are mirrored about
+H1: a direction <code class="docutils literal notranslate"><span class="pre">d_old</span></code> corresponds to <code class="docutils literal notranslate"><span class="pre">(360</span> <span class="pre">-</span> <span class="pre">d_old)</span> <span class="pre">%</span> <span class="pre">360</span></code> with
+the current convention (the two agree only for 0 and 180 degrees). The
+tilt angle is unaffected. The “ZH” and “ZP-H” corrections in earlier
+versions also rotated the horizontals with H1 and H2 swapped, so they
+removed tilt noise along a different direction than the one used to
+estimate the transfer function; re-run <code class="docutils literal notranslate"><span class="pre">atacr_daily_spectra</span></code> and the
+later steps to obtain corrected directions and corrections.</p>
+</div>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>In the MATLAB version of <code class="docutils literal notranslate"><span class="pre">ATaCR</span></code>, the “Angle from H1” (Figure 4 in the manual) corresponds to a counter-clockwise rotation of H1 and H2. Here, the angle corresponds to a clockwise rotation and the estimate is chosen to lie within +/- 90 degrees from a phase value of 0. Furthermore, we use a circular mean (as opposed to a linear mean) to calculate the phase, and consider a narrower range of tilt frequencies closer to 0 Hz, where tilt effects are most pronounced. This results in a different plot between the <code class="docutils literal notranslate"><span class="pre">OBStools</span></code> version and the MATLAB <code class="docutils literal notranslate"><span class="pre">ATaCR</span></code> version, but these differences should not affect the tilt noise removal process.</p>
@@ -3186,7 +3222,7 @@ In this case we do not need to specify any option and type in a terminal:</p>
 #######################################################################################
 #  _                        __             __                  _   _                  #
 # | |_ _ __ __ _ _ __  ___ / _| ___ _ __  / _|_   _ _ __   ___| |_(_) ___  _ __  ___  #
-# | __| &#39;__/ _` | &#39;_ \/ __| |_ / _ \ &#39;__|| |_| | | | &#39;_ \ / __| __| |/ _ \| &#39;_ \/ __| #
+# | __| '__/ _` | '_ \/ __| |_ / _ \ '__|| |_| | | | '_ \ / __| __| |/ _ \| '_ \/ __| #
 # | |_| | | (_| | | | \__ \  _|  __/ |   |  _| |_| | | | | (__| |_| | (_) | | | \__ \ #
 #  \__|_|  \__,_|_| |_|___/_|  \___|_|___|_|  \__,_|_| |_|\___|\__|_|\___/|_| |_|___/ #
 #                                   |_____|                                           #
@@ -3194,7 +3230,7 @@ In this case we do not need to specify any option and type in a terminal:</p>
 #######################################################################################
 
 
-Path to TF_STA/7D.M08A/ doesn&#39;t exist - creating it
+Path to TF_STA/7D.M08A/ doesn't exist - creating it
 
 |===============================================|
 |===============================================|
@@ -3252,7 +3288,7 @@ Vanuatu earthquake (be conservative with the options), type in a terminal:</p>
 ###############################################################################
 #      _                     _                 _                         _    #
 #   __| | _____      ___ __ | | ___   __ _  __| |    _____   _____ _ __ | |_  #
-#  / _` |/ _ \ \ /\ / / &#39;_ \| |/ _ \ / _` |/ _` |   / _ \ \ / / _ \ &#39;_ \| __| #
+#  / _` |/ _ \ \ /\ / / '_ \| |/ _ \ / _` |/ _` |   / _ \ \ / / _ \ '_ \| __| #
 # | (_| | (_) \ V  V /| | | | | (_) | (_| | (_| |  |  __/\ V /  __/ | | | |_  #
 #  \__,_|\___/ \_/\_/ |_| |_|_|\___/ \__,_|\__,_|___\___| \_/ \___|_| |_|\__| #
 #                                              |_____|                        #
@@ -3260,7 +3296,7 @@ Vanuatu earthquake (be conservative with the options), type in a terminal:</p>
 ###############################################################################
 
 
-Path to EVENTS/7D.M08A doesn&#39;t exist - creating it
+Path to EVENTS/7D.M08A doesn't exist - creating it
 
 |===============================================|
 |===============================================|
@@ -3325,7 +3361,7 @@ the final Figures 11 and 12, specify the <code class="docutils literal notransla
 ##################################################################
 #                               _                           _    #
 #   ___ ___  _ __ _ __ ___  ___| |_     _____   _____ _ __ | |_  #
-#  / __/ _ \| &#39;__| &#39;__/ _ \/ __| __|   / _ \ \ / / _ \ &#39;_ \| __| #
+#  / __/ _ \| '__| '__/ _ \/ __| __|   / _ \ \ / / _ \ '_ \| __| #
 # | (_| (_) | |  | | |  __/ (__| |_   |  __/\ V /  __/ | | | |_  #
 #  \___\___/|_|  |_|  \___|\___|\__|___\___| \_/ \___|_| |_|\__| #
 #                                 |_____|                        #
@@ -3359,9 +3395,9 @@ vertical seismogram obtained from the <code class="docutils literal notranslate"
 key <code class="docutils literal notranslate"><span class="pre">'ZP'</span></code>, you can do this by loading the <code class="docutils literal notranslate"><span class="pre">.pkl</span></code> file and typing:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="c1"># First load the EventStream object</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">pickle</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pkl</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">evstream</span> <span class="o">=</span> <span class="n">pkl</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="nb">open</span><span class="p">(</span><span class="s1">&#39;2012.069.transfunc.pkl&#39;</span><span class="p">,</span> <span class="s1">&#39;rb&#39;</span><span class="p">))</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="c1"># Extract the &#39;ZP&#39; corrected seismogram</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">corrected</span> <span class="o">=</span> <span class="n">evstream</span><span class="o">.</span><span class="n">correct</span><span class="p">[</span><span class="s1">&#39;ZP&#39;</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">evstream</span> <span class="o">=</span> <span class="n">pkl</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="nb">open</span><span class="p">(</span><span class="s1">'2012.069.transfunc.pkl'</span><span class="p">,</span> <span class="s1">'rb'</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="c1"># Extract the 'ZP' corrected seismogram</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">corrected</span> <span class="o">=</span> <span class="n">evstream</span><span class="o">.</span><span class="n">correct</span><span class="p">[</span><span class="s1">'ZP'</span><span class="p">]</span>
 </pre></div>
 </div>
 <p>You can check which transfer functions should be available based on the number of

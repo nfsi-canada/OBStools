@@ -5,16 +5,16 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>obstools.atacr.utils &mdash; Home 0.2.1 documentation</title>
+  <title>obstools.atacr.utils &mdash; Home 0.2.2 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
-      <link rel="stylesheet" type="text/css" href="../../../_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../../_static/css/theme.css?v=9edc463e" />
 
   
       <script src="../../../_static/jquery.js?v=5d32c60e"></script>
       <script src="../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="../../../_static/documentation_options.js?v=37f418d5"></script>
-      <script src="../../../_static/doctools.js?v=9bcbadda"></script>
-      <script src="../../../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../../_static/documentation_options.js?v=000c92bf"></script>
+      <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../../genindex.html" />
     <link rel="search" title="Search" href="../../../search.html" /> 
@@ -87,7 +87,7 @@
 <span class="c1"># This file is part of OBStools.</span>
 <span class="c1">#</span>
 <span class="c1"># Permission is hereby granted, free of charge, to any person obtaining a copy</span>
-<span class="c1"># of this software and associated documentation files (the &quot;Software&quot;), to deal</span>
+<span class="c1"># of this software and associated documentation files (the "Software"), to deal</span>
 <span class="c1"># in the Software without restriction, including without limitation the rights</span>
 <span class="c1"># to use, copy, modify, merge, publish, distribute, sublicense, and/or sell</span>
 <span class="c1"># copies of the Software, and to permit persons to whom the Software is</span>
@@ -96,18 +96,18 @@
 <span class="c1"># The above copyright notice and this permission notice shall be included in</span>
 <span class="c1"># all copies or substantial portions of the Software.</span>
 <span class="c1">#</span>
-<span class="c1"># THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR</span>
+<span class="c1"># THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR</span>
 <span class="c1"># IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,</span>
 <span class="c1"># FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE</span>
 <span class="c1"># AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER</span>
 <span class="c1"># LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,</span>
 <span class="c1"># OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE</span>
 <span class="c1"># SOFTWARE.</span>
-<span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">"""</span>
 <span class="sd">:mod:`~obstools.atacr.utils` contains several functions that are used in the</span>
 <span class="sd">class methods of `~obstools.atacr.classes`.</span>
 
-<span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">"""</span>
 
 <span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
@@ -123,7 +123,7 @@
 <div class="viewcode-block" id="traceshift">
 <a class="viewcode-back" href="../../../atacr.html#obstools.atacr.utils.traceshift">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">traceshift</span><span class="p">(</span><span class="n">trace</span><span class="p">,</span> <span class="n">tt</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Function to shift traces in time given travel time</span>
 
 
@@ -142,7 +142,7 @@
 <span class="sd">        Updated trace object</span>
 
 
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="c1"># Define frequencies</span>
     <span class="n">nt</span> <span class="o">=</span> <span class="n">trace</span><span class="o">.</span><span class="n">stats</span><span class="o">.</span><span class="n">npts</span>
@@ -170,7 +170,7 @@
 <div class="viewcode-block" id="QC_streams">
 <a class="viewcode-back" href="../../../atacr.html#obstools.atacr.utils.QC_streams">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">QC_streams</span><span class="p">(</span><span class="n">start</span><span class="p">,</span> <span class="n">end</span><span class="p">,</span> <span class="n">st</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Function for quality control of traces, which compares the</span>
 <span class="sd">    start and end times that were requested, as well as the total n</span>
 <span class="sd">    length of the traces.</span>
@@ -195,16 +195,16 @@
 <span class="sd">        Updated stream object</span>
 
 
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="c1"># Check start times</span>
     <span class="k">if</span> <span class="ow">not</span> <span class="n">np</span><span class="o">.</span><span class="n">all</span><span class="p">([</span><span class="n">tr</span><span class="o">.</span><span class="n">stats</span><span class="o">.</span><span class="n">starttime</span> <span class="o">==</span> <span class="n">start</span> <span class="k">for</span> <span class="n">tr</span> <span class="ow">in</span> <span class="n">st</span><span class="p">]):</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;*      Start times are not all close to true start: &quot;</span><span class="p">)</span>
-        <span class="p">[</span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;*        &quot;</span><span class="o">+</span><span class="n">tr</span><span class="o">.</span><span class="n">stats</span><span class="o">.</span><span class="n">channel</span><span class="o">+</span><span class="s2">&quot; &quot;</span> <span class="o">+</span>
-               <span class="nb">str</span><span class="p">(</span><span class="n">tr</span><span class="o">.</span><span class="n">stats</span><span class="o">.</span><span class="n">starttime</span><span class="p">)</span><span class="o">+</span><span class="s2">&quot; &quot;</span> <span class="o">+</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"*      Start times are not all close to true start: "</span><span class="p">)</span>
+        <span class="p">[</span><span class="nb">print</span><span class="p">(</span><span class="s2">"*        "</span><span class="o">+</span><span class="n">tr</span><span class="o">.</span><span class="n">stats</span><span class="o">.</span><span class="n">channel</span><span class="o">+</span><span class="s2">" "</span> <span class="o">+</span>
+               <span class="nb">str</span><span class="p">(</span><span class="n">tr</span><span class="o">.</span><span class="n">stats</span><span class="o">.</span><span class="n">starttime</span><span class="p">)</span><span class="o">+</span><span class="s2">" "</span> <span class="o">+</span>
                <span class="nb">str</span><span class="p">(</span><span class="n">tr</span><span class="o">.</span><span class="n">stats</span><span class="o">.</span><span class="n">endtime</span><span class="p">))</span> <span class="k">for</span> <span class="n">tr</span> <span class="ow">in</span> <span class="n">st</span><span class="p">]</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;*        True start: &quot;</span><span class="o">+</span><span class="nb">str</span><span class="p">(</span><span class="n">start</span><span class="p">))</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;*   -&gt; Shifting traces to true start&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"*        True start: "</span><span class="o">+</span><span class="nb">str</span><span class="p">(</span><span class="n">start</span><span class="p">))</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"*   -&gt; Shifting traces to true start"</span><span class="p">)</span>
         <span class="n">delay</span> <span class="o">=</span> <span class="p">[</span><span class="n">tr</span><span class="o">.</span><span class="n">stats</span><span class="o">.</span><span class="n">starttime</span> <span class="o">-</span> <span class="n">start</span> <span class="k">for</span> <span class="n">tr</span> <span class="ow">in</span> <span class="n">st</span><span class="p">]</span>
         <span class="n">st_shifted</span> <span class="o">=</span> <span class="n">Stream</span><span class="p">(</span>
             <span class="n">traces</span><span class="o">=</span><span class="p">[</span><span class="n">traceshift</span><span class="p">(</span><span class="n">tr</span><span class="p">,</span> <span class="n">dt</span><span class="p">)</span> <span class="k">for</span> <span class="n">tr</span><span class="p">,</span> <span class="n">dt</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">st</span><span class="p">,</span> <span class="n">delay</span><span class="p">)])</span>
@@ -215,28 +215,28 @@
     <span class="k">try</span><span class="p">:</span>
         <span class="n">st</span><span class="o">.</span><span class="n">trim</span><span class="p">(</span><span class="n">start</span><span class="p">,</span> <span class="n">end</span><span class="o">-</span><span class="n">dt</span><span class="p">,</span> <span class="n">fill_value</span><span class="o">=</span><span class="mf">0.</span><span class="p">,</span> <span class="n">pad</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
     <span class="k">except</span> <span class="ne">Exception</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;*   Unable to trim&quot;</span><span class="p">)</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;*   -&gt; Skipping&quot;</span><span class="p">)</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;**************************************************&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"*   Unable to trim"</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"*   -&gt; Skipping"</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"**************************************************"</span><span class="p">)</span>
         <span class="k">return</span> <span class="kc">False</span><span class="p">,</span> <span class="kc">None</span>
 
     <span class="c1"># Check final lengths - they should all be equal if start times</span>
     <span class="c1"># and sampling rates are all equal and traces have been trimmed</span>
     <span class="n">sr</span> <span class="o">=</span> <span class="n">st</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">stats</span><span class="o">.</span><span class="n">sampling_rate</span>
     <span class="k">if</span> <span class="ow">not</span> <span class="n">np</span><span class="o">.</span><span class="n">allclose</span><span class="p">([</span><span class="n">tr</span><span class="o">.</span><span class="n">stats</span><span class="o">.</span><span class="n">npts</span> <span class="k">for</span> <span class="n">tr</span> <span class="ow">in</span> <span class="n">st</span><span class="p">[</span><span class="mi">1</span><span class="p">:]],</span> <span class="n">st</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">stats</span><span class="o">.</span><span class="n">npts</span><span class="p">):</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;*   Lengths are incompatible: &quot;</span><span class="p">)</span>
-        <span class="p">[</span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;*       &quot;</span><span class="o">+</span><span class="nb">str</span><span class="p">(</span><span class="n">tr</span><span class="o">.</span><span class="n">stats</span><span class="o">.</span><span class="n">npts</span><span class="p">))</span> <span class="k">for</span> <span class="n">tr</span> <span class="ow">in</span> <span class="n">st</span><span class="p">]</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;*   -&gt; Skipping&quot;</span><span class="p">)</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;**************************************************&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"*   Lengths are incompatible: "</span><span class="p">)</span>
+        <span class="p">[</span><span class="nb">print</span><span class="p">(</span><span class="s2">"*       "</span><span class="o">+</span><span class="nb">str</span><span class="p">(</span><span class="n">tr</span><span class="o">.</span><span class="n">stats</span><span class="o">.</span><span class="n">npts</span><span class="p">))</span> <span class="k">for</span> <span class="n">tr</span> <span class="ow">in</span> <span class="n">st</span><span class="p">]</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"*   -&gt; Skipping"</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"**************************************************"</span><span class="p">)</span>
 
         <span class="k">return</span> <span class="kc">False</span><span class="p">,</span> <span class="kc">None</span>
 
     <span class="k">elif</span> <span class="ow">not</span> <span class="n">np</span><span class="o">.</span><span class="n">allclose</span><span class="p">([</span><span class="n">st</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">stats</span><span class="o">.</span><span class="n">npts</span><span class="p">],</span> <span class="nb">int</span><span class="p">((</span><span class="n">end</span> <span class="o">-</span> <span class="n">start</span><span class="p">)</span><span class="o">*</span><span class="n">sr</span><span class="p">),</span> <span class="n">atol</span><span class="o">=</span><span class="mi">1</span><span class="p">):</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;*   Length is too short: &quot;</span><span class="p">)</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;*      &quot;</span><span class="o">+</span><span class="nb">str</span><span class="p">(</span><span class="n">st</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">stats</span><span class="o">.</span><span class="n">npts</span><span class="p">)</span> <span class="o">+</span>
-              <span class="s2">&quot; ~= &quot;</span><span class="o">+</span><span class="nb">str</span><span class="p">(</span><span class="nb">int</span><span class="p">((</span><span class="n">end</span> <span class="o">-</span> <span class="n">start</span><span class="p">)</span><span class="o">*</span><span class="n">sr</span><span class="p">)))</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;*   -&gt; Skipping&quot;</span><span class="p">)</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;**************************************************&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"*   Length is too short: "</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"*      "</span><span class="o">+</span><span class="nb">str</span><span class="p">(</span><span class="n">st</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">stats</span><span class="o">.</span><span class="n">npts</span><span class="p">)</span> <span class="o">+</span>
+              <span class="s2">" ~= "</span><span class="o">+</span><span class="nb">str</span><span class="p">(</span><span class="nb">int</span><span class="p">((</span><span class="n">end</span> <span class="o">-</span> <span class="n">start</span><span class="p">)</span><span class="o">*</span><span class="n">sr</span><span class="p">)))</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"*   -&gt; Skipping"</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"**************************************************"</span><span class="p">)</span>
 
         <span class="k">return</span> <span class="kc">False</span><span class="p">,</span> <span class="kc">None</span>
 
@@ -248,7 +248,7 @@
 <div class="viewcode-block" id="update_stats">
 <a class="viewcode-back" href="../../../atacr.html#obstools.atacr.utils.update_stats">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">update_stats</span><span class="p">(</span><span class="n">tr</span><span class="p">,</span> <span class="n">stla</span><span class="p">,</span> <span class="n">stlo</span><span class="p">,</span> <span class="n">stel</span><span class="p">,</span> <span class="n">cha</span><span class="p">,</span> <span class="n">evla</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">evlo</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Function to include SAC metadata to :class:`~obspy.core.Trace` objects</span>
 
 <span class="sd">    Parameters</span>
@@ -275,7 +275,7 @@
 <span class="sd">    tr : :class:`~obspy.core.Trace` object</span>
 <span class="sd">        Updated trace object</span>
 
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="n">tr</span><span class="o">.</span><span class="n">stats</span><span class="o">.</span><span class="n">sac</span> <span class="o">=</span> <span class="n">AttribDict</span><span class="p">()</span>
     <span class="n">tr</span><span class="o">.</span><span class="n">stats</span><span class="o">.</span><span class="n">sac</span><span class="o">.</span><span class="n">stla</span> <span class="o">=</span> <span class="n">stla</span>
@@ -294,7 +294,7 @@
 <div class="viewcode-block" id="get_data">
 <a class="viewcode-back" href="../../../atacr.html#obstools.atacr.utils.get_data">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">get_data</span><span class="p">(</span><span class="n">datapath</span><span class="p">,</span> <span class="n">tstart</span><span class="p">,</span> <span class="n">tend</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Function to grab all available noise data given a path and data time range</span>
 
 <span class="sd">    Parameters</span>
@@ -312,7 +312,7 @@
 <span class="sd">        Corresponding trace objects for components H1, H2, HZ and HP. Returns</span>
 <span class="sd">        empty traces for missing components.</span>
 
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="c1"># Define empty streams</span>
     <span class="n">trN1</span> <span class="o">=</span> <span class="n">Stream</span><span class="p">()</span>
@@ -327,22 +327,22 @@
     <span class="k">while</span> <span class="n">t1</span> <span class="o">&lt;</span> <span class="n">tend</span><span class="p">:</span>
 
         <span class="c1"># Time stamp used in file name</span>
-        <span class="n">tstamp</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">t1</span><span class="o">.</span><span class="n">year</span><span class="p">)</span><span class="o">.</span><span class="n">zfill</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span><span class="o">+</span><span class="s1">&#39;.&#39;</span><span class="o">+</span><span class="nb">str</span><span class="p">(</span><span class="n">t1</span><span class="o">.</span><span class="n">julday</span><span class="p">)</span><span class="o">.</span><span class="n">zfill</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="o">+</span><span class="s1">&#39;.&#39;</span>
+        <span class="n">tstamp</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">t1</span><span class="o">.</span><span class="n">year</span><span class="p">)</span><span class="o">.</span><span class="n">zfill</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span><span class="o">+</span><span class="s1">'.'</span><span class="o">+</span><span class="nb">str</span><span class="p">(</span><span class="n">t1</span><span class="o">.</span><span class="n">julday</span><span class="p">)</span><span class="o">.</span><span class="n">zfill</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="o">+</span><span class="s1">'.'</span>
 
         <span class="c1"># Cycle through directory and load files</span>
-        <span class="n">p</span> <span class="o">=</span> <span class="n">datapath</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s1">&#39;*.*&#39;</span><span class="p">)</span>
+        <span class="n">p</span> <span class="o">=</span> <span class="n">datapath</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s1">'*.*'</span><span class="p">)</span>
         <span class="n">files</span> <span class="o">=</span> <span class="p">[</span><span class="n">x</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">p</span> <span class="k">if</span> <span class="n">x</span><span class="o">.</span><span class="n">is_file</span><span class="p">()]</span>
         <span class="k">for</span> <span class="n">file</span> <span class="ow">in</span> <span class="n">files</span><span class="p">:</span>
-            <span class="k">if</span> <span class="n">fnmatch</span><span class="o">.</span><span class="n">fnmatch</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">),</span> <span class="s1">&#39;*&#39;</span> <span class="o">+</span> <span class="n">tstamp</span> <span class="o">+</span> <span class="s1">&#39;*1.SAC&#39;</span><span class="p">):</span>
+            <span class="k">if</span> <span class="n">fnmatch</span><span class="o">.</span><span class="n">fnmatch</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">),</span> <span class="s1">'*'</span> <span class="o">+</span> <span class="n">tstamp</span> <span class="o">+</span> <span class="s1">'*1.SAC'</span><span class="p">):</span>
                 <span class="n">tr</span> <span class="o">=</span> <span class="n">read</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">))</span>
                 <span class="n">trN1</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">tr</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
-            <span class="k">elif</span> <span class="n">fnmatch</span><span class="o">.</span><span class="n">fnmatch</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">),</span> <span class="s1">&#39;*&#39;</span> <span class="o">+</span> <span class="n">tstamp</span> <span class="o">+</span> <span class="s1">&#39;*2.SAC&#39;</span><span class="p">):</span>
+            <span class="k">elif</span> <span class="n">fnmatch</span><span class="o">.</span><span class="n">fnmatch</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">),</span> <span class="s1">'*'</span> <span class="o">+</span> <span class="n">tstamp</span> <span class="o">+</span> <span class="s1">'*2.SAC'</span><span class="p">):</span>
                 <span class="n">tr</span> <span class="o">=</span> <span class="n">read</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">))</span>
                 <span class="n">trN2</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">tr</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
-            <span class="k">elif</span> <span class="n">fnmatch</span><span class="o">.</span><span class="n">fnmatch</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">),</span> <span class="s1">&#39;*&#39;</span> <span class="o">+</span> <span class="n">tstamp</span> <span class="o">+</span> <span class="s1">&#39;*Z.SAC&#39;</span><span class="p">):</span>
+            <span class="k">elif</span> <span class="n">fnmatch</span><span class="o">.</span><span class="n">fnmatch</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">),</span> <span class="s1">'*'</span> <span class="o">+</span> <span class="n">tstamp</span> <span class="o">+</span> <span class="s1">'*Z.SAC'</span><span class="p">):</span>
                 <span class="n">tr</span> <span class="o">=</span> <span class="n">read</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">))</span>
                 <span class="n">trNZ</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">tr</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
-            <span class="k">elif</span> <span class="n">fnmatch</span><span class="o">.</span><span class="n">fnmatch</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">),</span> <span class="s1">&#39;*&#39;</span> <span class="o">+</span> <span class="n">tstamp</span> <span class="o">+</span> <span class="s1">&#39;*H.SAC&#39;</span><span class="p">):</span>
+            <span class="k">elif</span> <span class="n">fnmatch</span><span class="o">.</span><span class="n">fnmatch</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">),</span> <span class="s1">'*'</span> <span class="o">+</span> <span class="n">tstamp</span> <span class="o">+</span> <span class="s1">'*H.SAC'</span><span class="p">):</span>
                 <span class="n">tr</span> <span class="o">=</span> <span class="n">read</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">))</span>
                 <span class="n">trNP</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">tr</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
 
@@ -380,7 +380,7 @@
 <div class="viewcode-block" id="get_event">
 <a class="viewcode-back" href="../../../atacr.html#obstools.atacr.utils.get_event">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">get_event</span><span class="p">(</span><span class="n">eventpath</span><span class="p">,</span> <span class="n">tstart</span><span class="p">,</span> <span class="n">tend</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Function to grab all available earthquake data given a path and data time</span>
 <span class="sd">    range</span>
 
@@ -399,17 +399,17 @@
 <span class="sd">        Corresponding trace objects for components H1, H2, HZ and HP. Returns</span>
 <span class="sd">        empty traces for missing components.</span>
 
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="c1"># Find out how many events from Z.SAC files</span>
-    <span class="n">eventfiles</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">eventpath</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s1">&#39;*Z.SAC&#39;</span><span class="p">))</span>
+    <span class="n">eventfiles</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">eventpath</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s1">'*Z.SAC'</span><span class="p">))</span>
     <span class="k">if</span> <span class="ow">not</span> <span class="n">eventfiles</span><span class="p">:</span>
-        <span class="k">raise</span> <span class="ne">Exception</span><span class="p">(</span><span class="s2">&quot;No event found in folder &quot;</span><span class="o">+</span><span class="nb">str</span><span class="p">(</span><span class="n">eventpath</span><span class="p">))</span>
+        <span class="k">raise</span> <span class="ne">Exception</span><span class="p">(</span><span class="s2">"No event found in folder "</span><span class="o">+</span><span class="nb">str</span><span class="p">(</span><span class="n">eventpath</span><span class="p">))</span>
 
     <span class="c1"># Extract events from time stamps</span>
-    <span class="n">prefix</span> <span class="o">=</span> <span class="p">[</span><span class="n">file</span><span class="o">.</span><span class="n">name</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;.&#39;</span><span class="p">)</span> <span class="k">for</span> <span class="n">file</span> <span class="ow">in</span> <span class="n">eventfiles</span><span class="p">]</span>
-    <span class="n">evstamp</span> <span class="o">=</span> <span class="p">[</span><span class="n">p</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">+</span><span class="s1">&#39;.&#39;</span><span class="o">+</span><span class="n">p</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">+</span><span class="s1">&#39;.&#39;</span><span class="o">+</span><span class="n">p</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">+</span><span class="s1">&#39;.&#39;</span><span class="o">+</span><span class="n">p</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="o">+</span><span class="s1">&#39;.&#39;</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">prefix</span><span class="p">]</span>
-    <span class="n">evDateTime</span> <span class="o">=</span> <span class="p">[</span><span class="n">UTCDateTime</span><span class="p">(</span><span class="n">p</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">+</span><span class="s1">&#39;-&#39;</span><span class="o">+</span><span class="n">p</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">+</span><span class="s1">&#39;T&#39;</span><span class="o">+</span><span class="n">p</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">+</span><span class="s2">&quot;:&quot;</span><span class="o">+</span><span class="n">p</span><span class="p">[</span><span class="mi">3</span><span class="p">])</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">prefix</span><span class="p">]</span>
+    <span class="n">prefix</span> <span class="o">=</span> <span class="p">[</span><span class="n">file</span><span class="o">.</span><span class="n">name</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">'.'</span><span class="p">)</span> <span class="k">for</span> <span class="n">file</span> <span class="ow">in</span> <span class="n">eventfiles</span><span class="p">]</span>
+    <span class="n">evstamp</span> <span class="o">=</span> <span class="p">[</span><span class="n">p</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">+</span><span class="s1">'.'</span><span class="o">+</span><span class="n">p</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">+</span><span class="s1">'.'</span><span class="o">+</span><span class="n">p</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">+</span><span class="s1">'.'</span><span class="o">+</span><span class="n">p</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="o">+</span><span class="s1">'.'</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">prefix</span><span class="p">]</span>
+    <span class="n">evDateTime</span> <span class="o">=</span> <span class="p">[</span><span class="n">UTCDateTime</span><span class="p">(</span><span class="n">p</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">+</span><span class="s1">'-'</span><span class="o">+</span><span class="n">p</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">+</span><span class="s1">'T'</span><span class="o">+</span><span class="n">p</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">+</span><span class="s2">":"</span><span class="o">+</span><span class="n">p</span><span class="p">[</span><span class="mi">3</span><span class="p">])</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">prefix</span><span class="p">]</span>
 
     <span class="c1"># Define empty streams</span>
     <span class="n">tr1</span> <span class="o">=</span> <span class="n">Stream</span><span class="p">()</span>
@@ -422,19 +422,19 @@
         <span class="k">if</span> <span class="n">event</span> <span class="o">&gt;=</span> <span class="n">tstart</span> <span class="ow">and</span> <span class="n">event</span> <span class="o">&lt;=</span> <span class="n">tend</span><span class="p">:</span>
 
             <span class="c1"># Cycle through directory and load files</span>
-            <span class="n">p</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">eventpath</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s1">&#39;*.SAC&#39;</span><span class="p">))</span>
+            <span class="n">p</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">eventpath</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s1">'*.SAC'</span><span class="p">))</span>
             <span class="n">files</span> <span class="o">=</span> <span class="p">[</span><span class="n">x</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">p</span> <span class="k">if</span> <span class="n">x</span><span class="o">.</span><span class="n">is_file</span><span class="p">()]</span>
             <span class="k">for</span> <span class="n">file</span> <span class="ow">in</span> <span class="n">files</span><span class="p">:</span>
-                <span class="k">if</span> <span class="n">fnmatch</span><span class="o">.</span><span class="n">fnmatch</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">),</span> <span class="s1">&#39;*&#39;</span> <span class="o">+</span> <span class="n">tstamp</span> <span class="o">+</span> <span class="s1">&#39;*1.SAC&#39;</span><span class="p">):</span>
+                <span class="k">if</span> <span class="n">fnmatch</span><span class="o">.</span><span class="n">fnmatch</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">),</span> <span class="s1">'*'</span> <span class="o">+</span> <span class="n">tstamp</span> <span class="o">+</span> <span class="s1">'*1.SAC'</span><span class="p">):</span>
                     <span class="n">tr</span> <span class="o">=</span> <span class="n">read</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">))</span>
                     <span class="n">tr1</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">tr</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
-                <span class="k">elif</span> <span class="n">fnmatch</span><span class="o">.</span><span class="n">fnmatch</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">),</span> <span class="s1">&#39;*&#39;</span> <span class="o">+</span> <span class="n">tstamp</span> <span class="o">+</span> <span class="s1">&#39;*2.SAC&#39;</span><span class="p">):</span>
+                <span class="k">elif</span> <span class="n">fnmatch</span><span class="o">.</span><span class="n">fnmatch</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">),</span> <span class="s1">'*'</span> <span class="o">+</span> <span class="n">tstamp</span> <span class="o">+</span> <span class="s1">'*2.SAC'</span><span class="p">):</span>
                     <span class="n">tr</span> <span class="o">=</span> <span class="n">read</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">))</span>
                     <span class="n">tr2</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">tr</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
-                <span class="k">elif</span> <span class="n">fnmatch</span><span class="o">.</span><span class="n">fnmatch</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">),</span> <span class="s1">&#39;*&#39;</span> <span class="o">+</span> <span class="n">tstamp</span> <span class="o">+</span> <span class="s1">&#39;*Z.SAC&#39;</span><span class="p">):</span>
+                <span class="k">elif</span> <span class="n">fnmatch</span><span class="o">.</span><span class="n">fnmatch</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">),</span> <span class="s1">'*'</span> <span class="o">+</span> <span class="n">tstamp</span> <span class="o">+</span> <span class="s1">'*Z.SAC'</span><span class="p">):</span>
                     <span class="n">tr</span> <span class="o">=</span> <span class="n">read</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">))</span>
                     <span class="n">trZ</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">tr</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
-                <span class="k">elif</span> <span class="n">fnmatch</span><span class="o">.</span><span class="n">fnmatch</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">),</span> <span class="s1">&#39;*&#39;</span> <span class="o">+</span> <span class="n">tstamp</span> <span class="o">+</span> <span class="s1">&#39;*H.SAC&#39;</span><span class="p">):</span>
+                <span class="k">elif</span> <span class="n">fnmatch</span><span class="o">.</span><span class="n">fnmatch</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">),</span> <span class="s1">'*'</span> <span class="o">+</span> <span class="n">tstamp</span> <span class="o">+</span> <span class="s1">'*H.SAC'</span><span class="p">):</span>
                     <span class="n">tr</span> <span class="o">=</span> <span class="n">read</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">file</span><span class="p">))</span>
                     <span class="n">trP</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">tr</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
 
@@ -470,7 +470,7 @@
 <a class="viewcode-back" href="../../../atacr.html#obstools.atacr.utils.calculate_tilt">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">calculate_tilt</span><span class="p">(</span><span class="n">ft1</span><span class="p">,</span> <span class="n">ft2</span><span class="p">,</span> <span class="n">ftZ</span><span class="p">,</span> <span class="n">ftP</span><span class="p">,</span> <span class="n">f</span><span class="p">,</span> <span class="n">goodwins</span><span class="p">,</span> <span class="n">tiltfreqs</span><span class="p">,</span>
                    <span class="n">fig_trf</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">savefig</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Determines tilt orientation from the maximum coherence between</span>
 <span class="sd">    rotated H1 and Z.</span>
 
@@ -506,11 +506,15 @@
 <span class="sd">    phi : :class:`~numpy.ndarray`</span>
 <span class="sd">        Array of azimuths CW from H1 considered</span>
 <span class="sd">    tilt_dir : float</span>
-<span class="sd">        Tilt direction (azimuth CW from H1) at maximum coherence</span>
-<span class="sd">        between rotated H1 and Z</span>
+<span class="sd">        Tilt direction, in degrees in [0, 360) clockwise from H1 (with H2</span>
+<span class="sd">        90 degrees clockwise from H1), at maximum coherence between rotated</span>
+<span class="sd">        H and Z. It is the horizontal direction toward which the top of the</span>
+<span class="sd">        Z component leans, i.e. the direction where rotated H and Z are in</span>
+<span class="sd">        phase. Values from versions before 0.2.2 correspond to</span>
+<span class="sd">        ``(360 - tilt_dir) % 360``.</span>
 <span class="sd">    tilt_ang : float</span>
-<span class="sd">        Tilt angle (down from HZ/3) at maximum coherence</span>
-<span class="sd">        between rotated H1 and Z</span>
+<span class="sd">        Tilt angle of the Z component away from vertical, in degrees</span>
+<span class="sd">        (arctan of the H-Z admittance at the tilt direction)</span>
 <span class="sd">    coh_value : float</span>
 <span class="sd">        Mean coherence value at tilt direction</span>
 <span class="sd">    phase_value : float</span>
@@ -518,12 +522,12 @@
 <span class="sd">    admit_value : float</span>
 <span class="sd">        Mean admittance value at tilt direction</span>
 
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="c1"># frequencies considered in averaging</span>
     <span class="n">freqs</span> <span class="o">=</span> <span class="p">(</span><span class="n">f</span> <span class="o">&gt;</span> <span class="n">tiltfreqs</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">f</span> <span class="o">&lt;</span> <span class="n">tiltfreqs</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span>
 
-    <span class="c1"># Mean of Z PSD - this one doesn&#39;t change with angle from H1</span>
+    <span class="c1"># Mean of Z PSD - this one doesn't change with angle from H1</span>
     <span class="n">cZZ</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">ftZ</span><span class="p">[</span><span class="n">goodwins</span><span class="p">,</span> <span class="p">:]</span> <span class="o">*</span>
                          <span class="n">np</span><span class="o">.</span><span class="n">conj</span><span class="p">(</span><span class="n">ftZ</span><span class="p">[</span><span class="n">goodwins</span><span class="p">,</span> <span class="p">:]),</span> <span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">))[</span><span class="mi">0</span><span class="p">:</span><span class="nb">len</span><span class="p">(</span><span class="n">f</span><span class="p">)]</span>
 
@@ -558,7 +562,7 @@
                 <span class="n">high</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">,</span>
                 <span class="n">low</span><span class="o">=-</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">)</span>
         <span class="k">except</span> <span class="ne">Exception</span><span class="p">:</span>
-            <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Exception&#39;</span><span class="p">)</span>
+            <span class="nb">print</span><span class="p">(</span><span class="s1">'Exception'</span><span class="p">)</span>
             <span class="n">coh</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="mf">0.</span>
             <span class="n">ad</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="mf">0.</span>
             <span class="n">ph</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="mf">0.</span>
@@ -581,11 +585,10 @@
 
     <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">phase_value</span><span class="p">)</span> <span class="o">&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="o">/</span><span class="mi">2</span><span class="p">:</span>
         <span class="n">tilt_dir</span> <span class="o">+=</span> <span class="mf">180.</span>
-    <span class="k">if</span> <span class="n">tilt_dir</span> <span class="o">&gt;</span> <span class="mf">360.</span><span class="p">:</span>
-        <span class="n">tilt_dir</span> <span class="o">-=</span> <span class="mf">360.</span>
+    <span class="n">tilt_dir</span> <span class="o">=</span> <span class="n">tilt_dir</span> <span class="o">%</span> <span class="mf">360.</span>
 
-    <span class="c1"># Refine search</span>
-    <span class="n">rphi</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">tilt_dir</span><span class="o">-</span><span class="mf">10.</span><span class="p">,</span> <span class="n">tilt_dir</span><span class="o">+</span><span class="mf">10.</span><span class="p">,</span> <span class="mf">1.</span><span class="p">)</span>
+    <span class="c1"># Refine search (+/- 10 degrees, inclusive, wrapped to [0, 360))</span>
+    <span class="n">rphi</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">tilt_dir</span><span class="o">-</span><span class="mf">10.</span><span class="p">,</span> <span class="n">tilt_dir</span><span class="o">+</span><span class="mf">10.5</span><span class="p">,</span> <span class="mf">1.</span><span class="p">)</span> <span class="o">%</span> <span class="mf">360.</span>
     <span class="n">rcoh</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">rphi</span><span class="p">))</span>
     <span class="n">rad</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">rphi</span><span class="p">))</span>
     <span class="n">rph</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">rphi</span><span class="p">))</span>
@@ -615,9 +618,9 @@
                 <span class="n">high</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">,</span>
                 <span class="n">low</span><span class="o">=-</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">)</span>
         <span class="k">except</span> <span class="ne">Exception</span><span class="p">:</span>
-            <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;* Warning: problems in the Tilt calculations. &quot;</span> <span class="o">+</span>
-                  <span class="s2">&quot;Setting coherence and phase between Z and rotated H &quot;</span> <span class="o">+</span>
-                  <span class="s2">&quot;to 0.&quot;</span><span class="p">)</span>
+            <span class="nb">print</span><span class="p">(</span><span class="s2">"* Warning: problems in the Tilt calculations. "</span> <span class="o">+</span>
+                  <span class="s2">"Setting coherence and phase between Z and rotated H "</span> <span class="o">+</span>
+                  <span class="s2">"to 0."</span><span class="p">)</span>
             <span class="n">rcoh</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="mf">0.</span>
             <span class="n">rad</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="mf">0.</span>
             <span class="n">rph</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="mf">0.</span>
@@ -631,6 +634,16 @@
     <span class="n">coh_value</span> <span class="o">=</span> <span class="n">rcoh</span><span class="p">[</span><span class="n">ind</span><span class="p">[</span><span class="mi">0</span><span class="p">]][</span><span class="mi">0</span><span class="p">]</span>
     <span class="n">tilt_dir</span> <span class="o">=</span> <span class="n">rphi</span><span class="p">[</span><span class="n">ind</span><span class="p">[</span><span class="mi">0</span><span class="p">]][</span><span class="mi">0</span><span class="p">]</span>
     <span class="n">tilt_ang</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arctan</span><span class="p">(</span><span class="n">admit_value</span><span class="p">)</span><span class="o">*</span><span class="mf">180.</span><span class="o">/</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span>
+
+    <span class="c1"># Resolve the 180-degree ambiguity at the refined maximum: coherence and</span>
+    <span class="c1"># admittance are unchanged when H changes sign (d -&gt; d + 180), so only</span>
+    <span class="c1"># the phase between H and Z tells the two directions apart. Keep the</span>
+    <span class="c1"># direction where H and Z are in phase (|phase| &lt;= 90 deg), which is the</span>
+    <span class="c1"># direction toward which the top of the Z component leans.</span>
+    <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">phase_value</span><span class="p">)</span> <span class="o">&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="o">/</span><span class="mi">2</span><span class="p">:</span>
+        <span class="n">tilt_dir</span> <span class="o">+=</span> <span class="mf">180.</span>
+        <span class="n">phase_value</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">angle</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="mi">1</span><span class="n">j</span><span class="o">*</span><span class="p">(</span><span class="n">phase_value</span> <span class="o">+</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">)))</span>
+    <span class="n">tilt_dir</span> <span class="o">=</span> <span class="n">tilt_dir</span> <span class="o">%</span> <span class="mf">360.</span>
 
     <span class="c1"># Now calculate spectra at tilt direction</span>
     <span class="n">ftH</span> <span class="o">=</span> <span class="n">rotate_dir</span><span class="p">(</span><span class="n">ft2</span><span class="p">,</span> <span class="n">ft1</span><span class="p">,</span> <span class="n">tilt_dir</span><span class="p">)</span>
@@ -653,7 +666,7 @@
 <div class="viewcode-block" id="smooth">
 <a class="viewcode-back" href="../../../atacr.html#obstools.atacr.utils.smooth">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">smooth</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">nd</span><span class="p">,</span> <span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Function to smooth power spectral density functions from the convolution</span>
 <span class="sd">    of a boxcar function with the PSD</span>
 
@@ -671,19 +684,19 @@
 <span class="sd">    filt : :class:`~numpy.ndarray`, optional</span>
 <span class="sd">        Filtered data</span>
 
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">data</span><span class="p">):</span>
         <span class="k">if</span> <span class="n">data</span><span class="o">.</span><span class="n">ndim</span> <span class="o">&gt;</span> <span class="mi">1</span><span class="p">:</span>
             <span class="n">filt</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">data</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
             <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">data</span><span class="o">.</span><span class="n">shape</span><span class="p">[::</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="n">axis</span><span class="p">]):</span>
                 <span class="k">if</span> <span class="n">axis</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
                     <span class="n">filt</span><span class="p">[:,</span> <span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">convolve</span><span class="p">(</span>
-                        <span class="n">data</span><span class="p">[:,</span> <span class="n">i</span><span class="p">],</span> <span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">((</span><span class="n">nd</span><span class="p">,))</span><span class="o">/</span><span class="n">nd</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s1">&#39;same&#39;</span><span class="p">)</span>
+                        <span class="n">data</span><span class="p">[:,</span> <span class="n">i</span><span class="p">],</span> <span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">((</span><span class="n">nd</span><span class="p">,))</span><span class="o">/</span><span class="n">nd</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s1">'same'</span><span class="p">)</span>
                 <span class="k">elif</span> <span class="n">axis</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
                     <span class="n">filt</span><span class="p">[</span><span class="n">i</span><span class="p">,</span> <span class="p">:]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">convolve</span><span class="p">(</span>
-                        <span class="n">data</span><span class="p">[</span><span class="n">i</span><span class="p">,</span> <span class="p">:],</span> <span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">((</span><span class="n">nd</span><span class="p">,))</span><span class="o">/</span><span class="n">nd</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s1">&#39;same&#39;</span><span class="p">)</span>
+                        <span class="n">data</span><span class="p">[</span><span class="n">i</span><span class="p">,</span> <span class="p">:],</span> <span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">((</span><span class="n">nd</span><span class="p">,))</span><span class="o">/</span><span class="n">nd</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s1">'same'</span><span class="p">)</span>
         <span class="k">else</span><span class="p">:</span>
-            <span class="n">filt</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">convolve</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">((</span><span class="n">nd</span><span class="p">,))</span><span class="o">/</span><span class="n">nd</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s1">&#39;same&#39;</span><span class="p">)</span>
+            <span class="n">filt</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">convolve</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">((</span><span class="n">nd</span><span class="p">,))</span><span class="o">/</span><span class="n">nd</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s1">'same'</span><span class="p">)</span>
         <span class="k">return</span> <span class="n">filt</span>
     <span class="k">else</span><span class="p">:</span>
         <span class="k">return</span> <span class="kc">None</span></div>
@@ -693,7 +706,7 @@
 <div class="viewcode-block" id="admittance">
 <a class="viewcode-back" href="../../../atacr.html#obstools.atacr.utils.admittance">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">admittance</span><span class="p">(</span><span class="n">Gxy</span><span class="p">,</span> <span class="n">Gxx</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Calculates admittance between two components</span>
 
 <span class="sd">    Parameters</span>
@@ -708,7 +721,7 @@
 <span class="sd">    : :class:`~numpy.ndarray`, optional</span>
 <span class="sd">        Admittance between `x` and `y`</span>
 
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">Gxy</span><span class="p">)</span> <span class="ow">and</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">Gxx</span><span class="p">):</span>
         <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">Gxy</span><span class="p">)</span><span class="o">/</span><span class="n">Gxx</span>
@@ -720,7 +733,7 @@
 <div class="viewcode-block" id="coherence">
 <a class="viewcode-back" href="../../../atacr.html#obstools.atacr.utils.coherence">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">coherence</span><span class="p">(</span><span class="n">Gxy</span><span class="p">,</span> <span class="n">Gxx</span><span class="p">,</span> <span class="n">Gyy</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Calculates coherence between two components</span>
 
 <span class="sd">    Parameters</span>
@@ -737,7 +750,7 @@
 <span class="sd">    : :class:`~numpy.ndarray`, optional</span>
 <span class="sd">        Coherence between `x` and `y`</span>
 
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">Gxy</span><span class="p">)</span> <span class="ow">and</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">Gxx</span><span class="p">)</span> <span class="ow">and</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">Gxx</span><span class="p">):</span>
         <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">Gxy</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span><span class="o">/</span><span class="p">(</span><span class="n">Gxx</span><span class="o">*</span><span class="n">Gyy</span><span class="p">)</span>
@@ -749,7 +762,7 @@
 <div class="viewcode-block" id="phase">
 <a class="viewcode-back" href="../../../atacr.html#obstools.atacr.utils.phase">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">phase</span><span class="p">(</span><span class="n">Gxy</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Calculates phase angle between real and imaginary components</span>
 
 <span class="sd">    Parameters</span>
@@ -762,7 +775,7 @@
 <span class="sd">    : :class:`~numpy.ndarray`, optional</span>
 <span class="sd">        Phase angle between `x` and `y`</span>
 
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">Gxy</span><span class="p">):</span>
         <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">angle</span><span class="p">(</span><span class="n">Gxy</span><span class="p">)</span>
@@ -774,29 +787,40 @@
 <div class="viewcode-block" id="rotate_dir">
 <a class="viewcode-back" href="../../../atacr.html#obstools.atacr.utils.rotate_dir">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">rotate_dir</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">theta</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">    Rotates (x, y) data clockwise by an angle theta. Returns the</span>
-<span class="sd">    rotated component y.</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Projects horizontal data onto the direction at an angle theta,</span>
+<span class="sd">    measured clockwise from the `y` axis (seen from above), where the</span>
+<span class="sd">    `x` axis is 90 degrees clockwise from `y`. Call it as</span>
+<span class="sd">    ``rotate_dir(ft2, ft1, theta)`` so that `y` = H1 and `x` = H2</span>
+<span class="sd">    (H2 is 90 degrees clockwise from H1, as E is from N). The returned</span>
+<span class="sd">    component is ``cos(theta)*y + sin(theta)*x``, so theta = 90 returns H2.</span>
+
+<span class="sd">    .. note::</span>
+<span class="sd">        Before version 0.2.2 this function returned</span>
+<span class="sd">        ``cos(theta)*y - sin(theta)*x``, i.e., the angle was effectively</span>
+<span class="sd">        counter-clockwise from H1, although tilt directions were documented</span>
+<span class="sd">        as clockwise from H1. A tilt direction ``d_old`` obtained with an</span>
+<span class="sd">        older version corresponds to ``(360 - d_old) % 360`` now.</span>
 
 <span class="sd">    Parameters</span>
 <span class="sd">    ----------</span>
 <span class="sd">    x : :class:`~numpy.ndarray`</span>
-<span class="sd">        Array of values along the `x` coordinate</span>
+<span class="sd">        Array of values along the `x` coordinate (H2)</span>
 <span class="sd">    y : :class:`~numpy.ndarray`</span>
-<span class="sd">        Array of values along the `y` coordinate</span>
-<span class="sd">    theta : :class:`~numpy.ndarray`</span>
-<span class="sd">        Angle in degrees</span>
+<span class="sd">        Array of values along the `y` coordinate (H1)</span>
+<span class="sd">    theta : float</span>
+<span class="sd">        Angle in degrees, clockwise from `y` (H1)</span>
 
 <span class="sd">    Returns</span>
 <span class="sd">    -------</span>
 <span class="sd">    y_rotated: :class:`~numpy.ndarray`</span>
-<span class="sd">        Rotated array of component `y`</span>
+<span class="sd">        Component along the direction theta</span>
 
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="n">d</span> <span class="o">=</span> <span class="n">theta</span><span class="o">*</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="o">/</span><span class="mf">180.</span>
-    <span class="n">rot_mat</span> <span class="o">=</span> <span class="p">[[</span><span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">d</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">d</span><span class="p">)],</span>
-               <span class="p">[</span><span class="o">-</span><span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">d</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">d</span><span class="p">)]]</span>
+    <span class="n">rot_mat</span> <span class="o">=</span> <span class="p">[[</span><span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">d</span><span class="p">),</span> <span class="o">-</span><span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">d</span><span class="p">)],</span>
+               <span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">d</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">d</span><span class="p">)]]</span>
 
     <span class="n">vxy_rotated</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">tensordot</span><span class="p">(</span><span class="n">rot_mat</span><span class="p">,</span> <span class="p">[</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">],</span> <span class="n">axes</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 
@@ -827,7 +851,7 @@
 <div class="viewcode-block" id="robust">
 <a class="viewcode-back" href="../../../atacr.html#obstools.atacr.utils.robust">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">robust</span><span class="p">(</span><span class="n">array</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Calculates robust quantities using the robust standard units.</span>
 
 <span class="sd">    Parameters</span>
@@ -842,7 +866,7 @@
 <span class="sd">    outliers : :class:`~numpy.ndarray`</span>
 <span class="sd">        Array of outlier values</span>
 
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="n">median_array</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">median</span><span class="p">(</span><span class="n">array</span><span class="p">)</span>
     <span class="n">mad_array</span> <span class="o">=</span> <span class="mf">1.4826</span><span class="o">*</span><span class="n">np</span><span class="o">.</span><span class="n">median</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">array</span> <span class="o">-</span> <span class="n">median_array</span><span class="p">))</span>
