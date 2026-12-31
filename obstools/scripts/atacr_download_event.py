@@ -33,9 +33,11 @@ from obspy.clients.fdsn import Client as FDSN_Client
 from obspy.clients.filesystem.sds import Client as SDS_Client
 from obspy.geodetics.base import gps2dist_azimuth as epi
 from obspy.geodetics import kilometer2degrees as k2d
-from obspy import Stream, UTCDateTime, read_inventory
+from obspy import UTCDateTime, read_inventory
 
 from obstools.atacr import utils, EventStream
+
+from obstools.scripts._pressure import add_pressure_argument, download_pressure
 
 from pathlib import Path
 from argparse import ArgumentParser
@@ -89,6 +91,8 @@ def get_event_arguments(argv=None):
         default="Z",
         help="Specify the Vertical Component Channel Identifier. " +
         "[Default Z].")
+
+    add_pressure_argument(parser)
 
     # Server Settings
     ServerGroup = parser.add_argument_group(
@@ -638,36 +642,9 @@ def main(args=None):
                       " component. Try setting `--zcomp`. Continuing.")
                 continue
 
-            try:
-                print("*   -> Downloading ?DH data...")
-                stp = client.get_waveforms(
-                    network=sta.network,
-                    station=sta.station,
-                    location=sta.location[0],
-                    channel='?DH',
-                    starttime=t1,
-                    endtime=t2,
-                    attach_response=True)
-                if len(stp) > 1:
-                    print("WARNING: There are more than one ?DH trace")
-                    print("*   -> Keeping the highest sampling rate")
-                    print("*   -> Renaming channel to "+sta.channel[0]+"DH")
-                    if stp[0].stats.sampling_rate > \
-                            stp[1].stats.sampling_rate:
-                        stp = Stream(traces=stp[0])
-                    else:
-                        stp = Stream(traces=stp[1])
-                try:
-                    dum = stp.select(component='H')[0]
-                    print("*      ...done")
-                except Exception:
-                    print("*      Warning: Component ?DH not found. " +
-                          "Continuing")
-                    continue
-
-            except Exception:
-                print(" Client exception: Unable to download ?DH " +
-                      "component. Continuing")
+            stp = download_pressure(
+                client, sta, t1, t2, getattr(args, 'pressure_channel', '?DH'))
+            if not stp:
                 continue
 
             st = st1.merge() + st2.merge() + stz.merge() + stp.merge()
@@ -752,6 +729,7 @@ def main(args=None):
                     print("*   -> Inventory not found: Cannot remove " +
                           "instrument response")
                 trP = stp[0]
+                source_channel = trP.stats.channel
                 trP = utils.update_stats(
                     trP,
                     sta.latitude,
@@ -760,6 +738,7 @@ def main(args=None):
                     sta.channel[0]+'DH',
                     evla=lat,
                     evlo=lon)
+                trP.stats.sac.kuser0 = source_channel
                 trP.write(str(fileP), format='SAC')
             except Exception:
                 pass

@@ -24,6 +24,7 @@ py.install_sources(
   'obstools/scripts/atacr_correct_event.py',
   'obstools/scripts/comply_calculate.py',
   'obstools/scripts/__init__.py',
+  'obstools/scripts/_pressure.py',
   pure: false,
   preserve_path: true,
   )

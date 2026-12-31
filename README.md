@@ -23,6 +23,23 @@ Authors: [`Pascal Audet`](https://www.uogeophysics.com/authors/admin/) (Develope
 If you use `OBStools` in your work, please cite the 
 [`Zenodo DOI`](https://zenodo.org/badge/latestdoi/211722700).
  -->
+#### Selecting a pressure channel
+
+Both download commands accept an input pressure code, for example:
+
+```sh
+atacr_download_data stations.pkl --pressure-channel HDH
+atacr_download_event stations.pkl --pressure-channel HDH
+```
+
+By default, the commands request `?DH` and select the highest sampling rate
+from all matching channels. A specific code does not fall back to another
+sensor. Segments of the selected trace ID and rate are kept for merging.
+The original channel is used for response removal and recorded in SAC
+`KUSER0`. The output filename and `KCMPNM` keep the usual station-band
+convention (e.g. `BDH` for a `BH` station). Use a separate working directory
+to compare different pressure channels without overwriting earlier files.
+
 #### Contributing
 
 All constructive contributions are welcome, e.g. bug reports, discussions or suggestions for new features. You can either [open an issue on GitHub](https://github.com/nfsi-canada/OBStools/issues) or make a pull request with your proposed changes. Before making a pull request, check if there is a corresponding issue opened and reference it in the pull request. If there isn't one, it is recommended to open one with your rationale for the change. New functionality or significant changes to the code that alter its behavior should come with corresponding tests and documentation. If you are new to contributing, you can open a work-in-progress pull request and have it iteratively reviewed. 
