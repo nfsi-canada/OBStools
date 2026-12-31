@@ -50,7 +50,7 @@ jobs:
           conda install pytest
           mkdir empty
           cd empty
-          pytest -v ../obstools/tests/test_0_imports.py ../obstools/tests/test_1_args.py ../obstools/tests/test_5_tilt.py
+          pytest -v ../obstools/tests/test_0_imports.py ../obstools/tests/test_1_args.py ../obstools/tests/test_5_tilt.py ../obstools/tests/test_6_*.py
 
       - name: Make docs
         if: matrix.python-version == '3.12' 

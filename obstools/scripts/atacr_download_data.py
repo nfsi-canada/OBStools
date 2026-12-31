@@ -448,6 +448,9 @@ def main(args=None):
                     continue
 
             print("*   " + tstamp + ".*.SAC\n")
+            # A failed request must never reuse a previous day or station.
+            st1, st2, stz, stp = Stream(), Stream(), Stream(), Stream()
+
             # Get waveforms from client, one channel at a time
             try:
                 cha = sta.channel.upper() + '1'
@@ -556,9 +559,14 @@ def main(args=None):
                   st2.merge(fill_value='latest') +
                   stz.merge(fill_value='latest') +
                   stp.merge(fill_value='latest'))
-            if len(st) < 2:
-                raise Exception("Error: number of available traces is: " +
-                                str(len(st)))
+            # ATaCR needs the vertical plus pressure or both horizontals.
+            if not stz.select(component=args.zcomp) or not (
+                    stp.select(component='H') or
+                    (st1.select(component='1') and st2.select(component='2'))):
+                print("*   -> Insufficient components for this day. Skipping")
+                t1 += dt
+                t2 += dt
+                continue
 
             print("*   -> Resampling")
             # Detrend, filter
@@ -630,7 +638,7 @@ def main(args=None):
             # Extract traces - P
             try:
 
-                trP = stp.select(component='H')[0]
+                trP = st.select(component='H')[0]
 
                 print("*   -> Removing responses - Pressure data")
                 try:
